@@ -108,11 +108,8 @@ def fix_job(url: str, hdrs: dict, tid: int, jid: int) -> dict:
                 # Sort by near-point x (pts[0][0])
                 lefts = sorted([(s, pts[0][0]) for s, pts in lanes_in_frame if pts[0][0] < cx], key=lambda x: x[1], reverse=True)
                 rights = sorted([(s, pts[0][0]) for s, pts in lanes_in_frame if pts[0][0] >= cx], key=lambda x: x[1])
-                if not rights and len(lefts) >= 2:
-                    # All on left of center -> rightmost becomes R1
-                    rights = [lefts.pop(0)]
-                elif not lefts and len(rights) >= 2:
-                    lefts = [rights.pop(0)]
+                # Không ép một vạch sang phía bên kia: ảnh thiếu vạch một bên (dải phân cách,
+                # xe đỗ...) phải để thiếu L1/R1 và được coach miễn, không gán sai position.
 
                 assigns: list[tuple[dict, str]] = []
                 for idx, (s, _) in enumerate(lefts):

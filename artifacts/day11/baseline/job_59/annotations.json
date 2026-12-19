@@ -1,0 +1,3787 @@
+{
+  "version": 0,
+  "tags": [
+    {
+      "id": 177,
+      "label_id": 1132,
+      "frame": 0,
+      "group": 0,
+      "source": "file",
+      "attributes": [
+        {
+          "spec_id": 249,
+          "value": "front"
+        }
+      ]
+    },
+    {
+      "id": 178,
+      "label_id": 1133,
+      "frame": 0,
+      "group": 0,
+      "source": "file",
+      "attributes": [
+        {
+          "spec_id": 250,
+          "value": "day"
+        }
+      ]
+    },
+    {
+      "id": 179,
+      "label_id": 1134,
+      "frame": 0,
+      "group": 0,
+      "source": "file",
+      "attributes": [
+        {
+          "spec_id": 251,
+          "value": "clear"
+        }
+      ]
+    },
+    {
+      "id": 180,
+      "label_id": 1135,
+      "frame": 0,
+      "group": 0,
+      "source": "file",
+      "attributes": [
+        {
+          "spec_id": 252,
+          "value": "real"
+        }
+      ]
+    },
+    {
+      "id": 181,
+      "label_id": 1132,
+      "frame": 1,
+      "group": 0,
+      "source": "file",
+      "attributes": [
+        {
+          "spec_id": 249,
+          "value": "front"
+        }
+      ]
+    },
+    {
+      "id": 182,
+      "label_id": 1133,
+      "frame": 1,
+      "group": 0,
+      "source": "file",
+      "attributes": [
+        {
+          "spec_id": 250,
+          "value": "day"
+        }
+      ]
+    },
+    {
+      "id": 183,
+      "label_id": 1134,
+      "frame": 1,
+      "group": 0,
+      "source": "file",
+      "attributes": [
+        {
+          "spec_id": 251,
+          "value": "clear"
+        }
+      ]
+    },
+    {
+      "id": 184,
+      "label_id": 1135,
+      "frame": 1,
+      "group": 0,
+      "source": "file",
+      "attributes": [
+        {
+          "spec_id": 252,
+          "value": "real"
+        }
+      ]
+    },
+    {
+      "id": 185,
+      "label_id": 1132,
+      "frame": 2,
+      "group": 0,
+      "source": "file",
+      "attributes": [
+        {
+          "spec_id": 249,
+          "value": "front"
+        }
+      ]
+    },
+    {
+      "id": 186,
+      "label_id": 1133,
+      "frame": 2,
+      "group": 0,
+      "source": "file",
+      "attributes": [
+        {
+          "spec_id": 250,
+          "value": "day"
+        }
+      ]
+    },
+    {
+      "id": 187,
+      "label_id": 1134,
+      "frame": 2,
+      "group": 0,
+      "source": "file",
+      "attributes": [
+        {
+          "spec_id": 251,
+          "value": "clear"
+        }
+      ]
+    },
+    {
+      "id": 188,
+      "label_id": 1135,
+      "frame": 2,
+      "group": 0,
+      "source": "file",
+      "attributes": [
+        {
+          "spec_id": 252,
+          "value": "real"
+        }
+      ]
+    },
+    {
+      "id": 189,
+      "label_id": 1132,
+      "frame": 3,
+      "group": 0,
+      "source": "file",
+      "attributes": [
+        {
+          "spec_id": 249,
+          "value": "front"
+        }
+      ]
+    },
+    {
+      "id": 190,
+      "label_id": 1133,
+      "frame": 3,
+      "group": 0,
+      "source": "file",
+      "attributes": [
+        {
+          "spec_id": 250,
+          "value": "day"
+        }
+      ]
+    },
+    {
+      "id": 191,
+      "label_id": 1134,
+      "frame": 3,
+      "group": 0,
+      "source": "file",
+      "attributes": [
+        {
+          "spec_id": 251,
+          "value": "overcast"
+        }
+      ]
+    },
+    {
+      "id": 192,
+      "label_id": 1135,
+      "frame": 3,
+      "group": 0,
+      "source": "file",
+      "attributes": [
+        {
+          "spec_id": 252,
+          "value": "real"
+        }
+      ]
+    },
+    {
+      "id": 193,
+      "label_id": 1132,
+      "frame": 4,
+      "group": 0,
+      "source": "file",
+      "attributes": [
+        {
+          "spec_id": 249,
+          "value": "front"
+        }
+      ]
+    },
+    {
+      "id": 194,
+      "label_id": 1133,
+      "frame": 4,
+      "group": 0,
+      "source": "file",
+      "attributes": [
+        {
+          "spec_id": 250,
+          "value": "day"
+        }
+      ]
+    },
+    {
+      "id": 195,
+      "label_id": 1134,
+      "frame": 4,
+      "group": 0,
+      "source": "file",
+      "attributes": [
+        {
+          "spec_id": 251,
+          "value": "overcast"
+        }
+      ]
+    },
+    {
+      "id": 196,
+      "label_id": 1135,
+      "frame": 4,
+      "group": 0,
+      "source": "file",
+      "attributes": [
+        {
+          "spec_id": 252,
+          "value": "real"
+        }
+      ]
+    },
+    {
+      "id": 197,
+      "label_id": 1132,
+      "frame": 5,
+      "group": 0,
+      "source": "file",
+      "attributes": [
+        {
+          "spec_id": 249,
+          "value": "front"
+        }
+      ]
+    },
+    {
+      "id": 198,
+      "label_id": 1133,
+      "frame": 5,
+      "group": 0,
+      "source": "file",
+      "attributes": [
+        {
+          "spec_id": 250,
+          "value": "day"
+        }
+      ]
+    },
+    {
+      "id": 199,
+      "label_id": 1134,
+      "frame": 5,
+      "group": 0,
+      "source": "file",
+      "attributes": [
+        {
+          "spec_id": 251,
+          "value": "clear"
+        }
+      ]
+    },
+    {
+      "id": 200,
+      "label_id": 1135,
+      "frame": 5,
+      "group": 0,
+      "source": "file",
+      "attributes": [
+        {
+          "spec_id": 252,
+          "value": "real"
+        }
+      ]
+    },
+    {
+      "id": 201,
+      "label_id": 1132,
+      "frame": 6,
+      "group": 0,
+      "source": "file",
+      "attributes": [
+        {
+          "spec_id": 249,
+          "value": "front"
+        }
+      ]
+    },
+    {
+      "id": 202,
+      "label_id": 1133,
+      "frame": 6,
+      "group": 0,
+      "source": "file",
+      "attributes": [
+        {
+          "spec_id": 250,
+          "value": "day"
+        }
+      ]
+    },
+    {
+      "id": 203,
+      "label_id": 1134,
+      "frame": 6,
+      "group": 0,
+      "source": "file",
+      "attributes": [
+        {
+          "spec_id": 251,
+          "value": "overcast"
+        }
+      ]
+    },
+    {
+      "id": 204,
+      "label_id": 1135,
+      "frame": 6,
+      "group": 0,
+      "source": "file",
+      "attributes": [
+        {
+          "spec_id": 252,
+          "value": "real"
+        }
+      ]
+    },
+    {
+      "id": 205,
+      "label_id": 1132,
+      "frame": 7,
+      "group": 0,
+      "source": "file",
+      "attributes": [
+        {
+          "spec_id": 249,
+          "value": "front"
+        }
+      ]
+    },
+    {
+      "id": 206,
+      "label_id": 1133,
+      "frame": 7,
+      "group": 0,
+      "source": "file",
+      "attributes": [
+        {
+          "spec_id": 250,
+          "value": "day"
+        }
+      ]
+    },
+    {
+      "id": 207,
+      "label_id": 1134,
+      "frame": 7,
+      "group": 0,
+      "source": "file",
+      "attributes": [
+        {
+          "spec_id": 251,
+          "value": "overcast"
+        }
+      ]
+    },
+    {
+      "id": 208,
+      "label_id": 1135,
+      "frame": 7,
+      "group": 0,
+      "source": "file",
+      "attributes": [
+        {
+          "spec_id": 252,
+          "value": "real"
+        }
+      ]
+    },
+    {
+      "id": 209,
+      "label_id": 1132,
+      "frame": 8,
+      "group": 0,
+      "source": "file",
+      "attributes": [
+        {
+          "spec_id": 249,
+          "value": "front"
+        }
+      ]
+    },
+    {
+      "id": 210,
+      "label_id": 1133,
+      "frame": 8,
+      "group": 0,
+      "source": "file",
+      "attributes": [
+        {
+          "spec_id": 250,
+          "value": "day"
+        }
+      ]
+    },
+    {
+      "id": 211,
+      "label_id": 1134,
+      "frame": 8,
+      "group": 0,
+      "source": "file",
+      "attributes": [
+        {
+          "spec_id": 251,
+          "value": "clear"
+        }
+      ]
+    },
+    {
+      "id": 212,
+      "label_id": 1135,
+      "frame": 8,
+      "group": 0,
+      "source": "file",
+      "attributes": [
+        {
+          "spec_id": 252,
+          "value": "real"
+        }
+      ]
+    },
+    {
+      "id": 213,
+      "label_id": 1132,
+      "frame": 9,
+      "group": 0,
+      "source": "file",
+      "attributes": [
+        {
+          "spec_id": 249,
+          "value": "front"
+        }
+      ]
+    },
+    {
+      "id": 214,
+      "label_id": 1133,
+      "frame": 9,
+      "group": 0,
+      "source": "file",
+      "attributes": [
+        {
+          "spec_id": 250,
+          "value": "day"
+        }
+      ]
+    },
+    {
+      "id": 215,
+      "label_id": 1134,
+      "frame": 9,
+      "group": 0,
+      "source": "file",
+      "attributes": [
+        {
+          "spec_id": 251,
+          "value": "clear"
+        }
+      ]
+    },
+    {
+      "id": 216,
+      "label_id": 1135,
+      "frame": 9,
+      "group": 0,
+      "source": "file",
+      "attributes": [
+        {
+          "spec_id": 252,
+          "value": "real"
+        }
+      ]
+    },
+    {
+      "id": 217,
+      "label_id": 1132,
+      "frame": 10,
+      "group": 0,
+      "source": "file",
+      "attributes": [
+        {
+          "spec_id": 249,
+          "value": "front"
+        }
+      ]
+    },
+    {
+      "id": 218,
+      "label_id": 1133,
+      "frame": 10,
+      "group": 0,
+      "source": "file",
+      "attributes": [
+        {
+          "spec_id": 250,
+          "value": "day"
+        }
+      ]
+    },
+    {
+      "id": 219,
+      "label_id": 1134,
+      "frame": 10,
+      "group": 0,
+      "source": "file",
+      "attributes": [
+        {
+          "spec_id": 251,
+          "value": "clear"
+        }
+      ]
+    },
+    {
+      "id": 220,
+      "label_id": 1135,
+      "frame": 10,
+      "group": 0,
+      "source": "file",
+      "attributes": [
+        {
+          "spec_id": 252,
+          "value": "real"
+        }
+      ]
+    },
+    {
+      "id": 221,
+      "label_id": 1132,
+      "frame": 11,
+      "group": 0,
+      "source": "file",
+      "attributes": [
+        {
+          "spec_id": 249,
+          "value": "front"
+        }
+      ]
+    },
+    {
+      "id": 222,
+      "label_id": 1133,
+      "frame": 11,
+      "group": 0,
+      "source": "file",
+      "attributes": [
+        {
+          "spec_id": 250,
+          "value": "day"
+        }
+      ]
+    },
+    {
+      "id": 223,
+      "label_id": 1134,
+      "frame": 11,
+      "group": 0,
+      "source": "file",
+      "attributes": [
+        {
+          "spec_id": 251,
+          "value": "clear"
+        }
+      ]
+    },
+    {
+      "id": 224,
+      "label_id": 1135,
+      "frame": 11,
+      "group": 0,
+      "source": "file",
+      "attributes": [
+        {
+          "spec_id": 252,
+          "value": "real"
+        }
+      ]
+    },
+    {
+      "id": 225,
+      "label_id": 1132,
+      "frame": 12,
+      "group": 0,
+      "source": "file",
+      "attributes": [
+        {
+          "spec_id": 249,
+          "value": "front"
+        }
+      ]
+    },
+    {
+      "id": 226,
+      "label_id": 1133,
+      "frame": 12,
+      "group": 0,
+      "source": "file",
+      "attributes": [
+        {
+          "spec_id": 250,
+          "value": "day"
+        }
+      ]
+    },
+    {
+      "id": 227,
+      "label_id": 1134,
+      "frame": 12,
+      "group": 0,
+      "source": "file",
+      "attributes": [
+        {
+          "spec_id": 251,
+          "value": "overcast"
+        }
+      ]
+    },
+    {
+      "id": 228,
+      "label_id": 1135,
+      "frame": 12,
+      "group": 0,
+      "source": "file",
+      "attributes": [
+        {
+          "spec_id": 252,
+          "value": "real"
+        }
+      ]
+    },
+    {
+      "id": 229,
+      "label_id": 1132,
+      "frame": 13,
+      "group": 0,
+      "source": "file",
+      "attributes": [
+        {
+          "spec_id": 249,
+          "value": "front"
+        }
+      ]
+    },
+    {
+      "id": 230,
+      "label_id": 1133,
+      "frame": 13,
+      "group": 0,
+      "source": "file",
+      "attributes": [
+        {
+          "spec_id": 250,
+          "value": "night"
+        }
+      ]
+    },
+    {
+      "id": 231,
+      "label_id": 1134,
+      "frame": 13,
+      "group": 0,
+      "source": "file",
+      "attributes": [
+        {
+          "spec_id": 251,
+          "value": "clear"
+        }
+      ]
+    },
+    {
+      "id": 232,
+      "label_id": 1135,
+      "frame": 13,
+      "group": 0,
+      "source": "file",
+      "attributes": [
+        {
+          "spec_id": 252,
+          "value": "real"
+        }
+      ]
+    },
+    {
+      "id": 233,
+      "label_id": 1132,
+      "frame": 14,
+      "group": 0,
+      "source": "file",
+      "attributes": [
+        {
+          "spec_id": 249,
+          "value": "front"
+        }
+      ]
+    },
+    {
+      "id": 234,
+      "label_id": 1133,
+      "frame": 14,
+      "group": 0,
+      "source": "file",
+      "attributes": [
+        {
+          "spec_id": 250,
+          "value": "day"
+        }
+      ]
+    },
+    {
+      "id": 235,
+      "label_id": 1134,
+      "frame": 14,
+      "group": 0,
+      "source": "file",
+      "attributes": [
+        {
+          "spec_id": 251,
+          "value": "clear"
+        }
+      ]
+    },
+    {
+      "id": 236,
+      "label_id": 1135,
+      "frame": 14,
+      "group": 0,
+      "source": "file",
+      "attributes": [
+        {
+          "spec_id": 252,
+          "value": "real"
+        }
+      ]
+    },
+    {
+      "id": 237,
+      "label_id": 1132,
+      "frame": 15,
+      "group": 0,
+      "source": "file",
+      "attributes": [
+        {
+          "spec_id": 249,
+          "value": "front"
+        }
+      ]
+    },
+    {
+      "id": 238,
+      "label_id": 1133,
+      "frame": 15,
+      "group": 0,
+      "source": "file",
+      "attributes": [
+        {
+          "spec_id": 250,
+          "value": "day"
+        }
+      ]
+    },
+    {
+      "id": 239,
+      "label_id": 1134,
+      "frame": 15,
+      "group": 0,
+      "source": "file",
+      "attributes": [
+        {
+          "spec_id": 251,
+          "value": "overcast"
+        }
+      ]
+    },
+    {
+      "id": 240,
+      "label_id": 1135,
+      "frame": 15,
+      "group": 0,
+      "source": "file",
+      "attributes": [
+        {
+          "spec_id": 252,
+          "value": "real"
+        }
+      ]
+    }
+  ],
+  "shapes": [
+    {
+      "id": 16595,
+      "label_id": 1126,
+      "type": "polyline",
+      "frame": 0,
+      "group": 0,
+      "source": "manual",
+      "score": 1.0,
+      "occluded": false,
+      "outside": false,
+      "z_order": 0,
+      "rotation": 0.0,
+      "points": [
+        644.931640625,
+        672.93359375,
+        506.7891764309643,
+        576.9803355267395,
+        451.15894927526824,
+        535.5376830818932,
+        420.28230641771006,
+        513.4722708342306
+      ],
+      "attributes": [
+        {
+          "spec_id": 237,
+          "value": "L1"
+        },
+        {
+          "spec_id": 238,
+          "value": "dashed"
+        },
+        {
+          "spec_id": 239,
+          "value": "white"
+        },
+        {
+          "spec_id": 240,
+          "value": "single"
+        }
+      ],
+      "elements": []
+    },
+    {
+      "id": 16596,
+      "label_id": 1126,
+      "type": "polyline",
+      "frame": 0,
+      "group": 0,
+      "source": "manual",
+      "score": 1.0,
+      "occluded": false,
+      "outside": false,
+      "z_order": 0,
+      "rotation": 0.0,
+      "points": [
+        1280.0,
+        705.9078630885807,
+        934.0929496296121,
+        623.2521430081397,
+        626.0858545475712,
+        547.7828867028329,
+        461.7884161082038,
+        510.1350048217937
+      ],
+      "attributes": [
+        {
+          "spec_id": 237,
+          "value": "L1"
+        },
+        {
+          "spec_id": 238,
+          "value": "solid"
+        },
+        {
+          "spec_id": 239,
+          "value": "white"
+        },
+        {
+          "spec_id": 240,
+          "value": "single"
+        }
+      ],
+      "elements": []
+    },
+    {
+      "id": 16628,
+      "label_id": 1129,
+      "type": "polygon",
+      "frame": 0,
+      "group": 0,
+      "source": "manual",
+      "score": 1.0,
+      "occluded": false,
+      "outside": false,
+      "z_order": 0,
+      "rotation": 0.0,
+      "points": [
+        360.817075683226,
+        505.2900578972367,
+        316.96875,
+        543.498046875,
+        210.669921875,
+        637.021484375,
+        108.70367001343038,
+        720.0,
+        0.0,
+        720.0,
+        0.0,
+        604.8593148370674,
+        0.31640625,
+        603.796875,
+        336.54925359579283,
+        504.9669657404593
+      ],
+      "attributes": [
+        {
+          "spec_id": 241,
+          "value": "alternative"
+        }
+      ],
+      "elements": []
+    },
+    {
+      "id": 16629,
+      "label_id": 1129,
+      "type": "polygon",
+      "frame": 0,
+      "group": 0,
+      "source": "manual",
+      "score": 1.0,
+      "occluded": false,
+      "outside": false,
+      "z_order": 0,
+      "rotation": 0.0,
+      "points": [
+        360.817075683226,
+        505.2900578972367,
+        316.96875,
+        543.498046875,
+        210.669921875,
+        637.021484375,
+        108.70367001343038,
+        720.0,
+        1230.2030658501826,
+        720.0,
+        1280.0,
+        720.0,
+        1280.0,
+        640.3399567130546,
+        645.4154273183922,
+        529.5237000897214,
+        477.131539339116,
+        506.1713832289788,
+        442.1365200893488,
+        502.69195492881045,
+        381.7818214979743,
+        505.5691744847172
+      ],
+      "attributes": [
+        {
+          "spec_id": 241,
+          "value": "direct"
+        }
+      ],
+      "elements": []
+    },
+    {
+      "id": 16593,
+      "label_id": 1126,
+      "type": "polyline",
+      "frame": 0,
+      "group": 0,
+      "source": "manual",
+      "score": 1.0,
+      "occluded": false,
+      "outside": false,
+      "z_order": 0,
+      "rotation": 0.0,
+      "points": [
+        3.3046875,
+        601.392578125,
+        214.96635793881796,
+        538.3564585206368,
+        335.8906605705379,
+        505.2772136113381
+      ],
+      "attributes": [
+        {
+          "spec_id": 237,
+          "value": "L1"
+        },
+        {
+          "spec_id": 238,
+          "value": "solid"
+        },
+        {
+          "spec_id": 239,
+          "value": "white"
+        },
+        {
+          "spec_id": 240,
+          "value": "single"
+        }
+      ],
+      "elements": []
+    },
+    {
+      "id": 16594,
+      "label_id": 1126,
+      "type": "polyline",
+      "frame": 0,
+      "group": 0,
+      "source": "manual",
+      "score": 1.0,
+      "occluded": false,
+      "outside": false,
+      "z_order": 0,
+      "rotation": 0.0,
+      "points": [
+        123.29999999999927,
+        712.6000000000022,
+        312.2553469434715,
+        549.1256079775158,
+        338.04665449475215,
+        525.9857432586105,
+        358.05299586630645,
+        509.1129252344108,
+        364.32004256100845,
+        502.84587853970515
+      ],
+      "attributes": [
+        {
+          "spec_id": 237,
+          "value": "L1"
+        },
+        {
+          "spec_id": 238,
+          "value": "dashed"
+        },
+        {
+          "spec_id": 239,
+          "value": "white"
+        },
+        {
+          "spec_id": 240,
+          "value": "single"
+        }
+      ],
+      "elements": []
+    },
+    {
+      "id": 16642,
+      "label_id": 1129,
+      "type": "polygon",
+      "frame": 1,
+      "group": 0,
+      "source": "manual",
+      "score": 1.0,
+      "occluded": false,
+      "outside": false,
+      "z_order": 0,
+      "rotation": 0.0,
+      "points": [
+        419.75812130066333,
+        720.0,
+        421.4052734375,
+        717.6328125,
+        419.18359375,
+        719.5751953125,
+        451.3857421875,
+        672.3837890625,
+        516.3427734375,
+        567.1748046875,
+        545.728515625,
+        524.671875,
+        569.328125,
+        488.771484375,
+        595.427734375,
+        448.171875,
+        600.728515625,
+        425.9716796875,
+        594.828125,
+        414.771484375,
+        574.1279296875,
+        402.9716796875,
+        564.4714811047252,
+        397.5829588864326,
+        554.7767280109911,
+        396.24248355982854,
+        545.0763044041032,
+        396.41570540995053,
+        541.9599609375,
+        408.0791015625,
+        531.92578125,
+        415.8837890625,
+        460.57421875,
+        443.01171875,
+        342.3974609375,
+        484.2626953125,
+        0.0,
+        586.8310547089604,
+        0.0,
+        720.0
+      ],
+      "attributes": [
+        {
+          "spec_id": 241,
+          "value": "alternative"
+        }
+      ],
+      "elements": []
+    },
+    {
+      "id": 16641,
+      "label_id": 1129,
+      "type": "polygon",
+      "frame": 1,
+      "group": 0,
+      "source": "manual",
+      "score": 1.0,
+      "occluded": false,
+      "outside": false,
+      "z_order": 0,
+      "rotation": 0.0,
+      "points": [
+        545.0763044041032,
+        396.41570540995053,
+        541.9599609375,
+        408.0791015625,
+        531.92578125,
+        415.8837890625,
+        460.57421875,
+        443.01171875,
+        342.3974609375,
+        484.2626953125,
+        0.0,
+        586.8310547089604,
+        0.0,
+        506.6897704538442,
+        266.25902248690545,
+        454.2900100065526,
+        464.0505940831499,
+        416.021640719453,
+        522.0981205298722,
+        400.11231865627633,
+        530.6977540775351,
+        396.67246523721224
+      ],
+      "attributes": [
+        {
+          "spec_id": 241,
+          "value": "alternative"
+        }
+      ],
+      "elements": []
+    },
+    {
+      "id": 16600,
+      "label_id": 1127,
+      "type": "polyline",
+      "frame": 1,
+      "group": 0,
+      "source": "manual",
+      "score": 1.0,
+      "occluded": false,
+      "outside": false,
+      "z_order": 0,
+      "rotation": 0.0,
+      "points": [
+        1280.0,
+        626.0161787169847,
+        927.3078032093617,
+        483.2746344573752,
+        744.1532788253862,
+        424.6651866545035,
+        698.1981436163187,
+        414.00892341761937
+      ],
+      "attributes": [],
+      "elements": []
+    },
+    {
+      "id": 16598,
+      "label_id": 1126,
+      "type": "polyline",
+      "frame": 1,
+      "group": 0,
+      "source": "manual",
+      "score": 1.0,
+      "occluded": false,
+      "outside": false,
+      "z_order": 0,
+      "rotation": 0.0,
+      "points": [
+        512.46875,
+        568.0234375,
+        575.1071843746358,
+        479.0335261835571,
+        599.6007833828844,
+        437.1308964869095,
+        601.2423297008972,
+        417.34594349612235,
+        590.6154772211303,
+        411.7301271450233,
+        569.9233538967019,
+        400.4984944428288
+      ],
+      "attributes": [
+        {
+          "spec_id": 237,
+          "value": "L1"
+        },
+        {
+          "spec_id": 238,
+          "value": "dashed"
+        },
+        {
+          "spec_id": 239,
+          "value": "white"
+        },
+        {
+          "spec_id": 240,
+          "value": "single"
+        }
+      ],
+      "elements": []
+    },
+    {
+      "id": 16597,
+      "label_id": 1126,
+      "type": "polyline",
+      "frame": 1,
+      "group": 0,
+      "source": "manual",
+      "score": 1.0,
+      "occluded": false,
+      "outside": false,
+      "z_order": 0,
+      "rotation": 0.0,
+      "points": [
+        8.513671875,
+        586.2578125,
+        257.9245109785734,
+        510.2841555150335,
+        399.3738661059615,
+        465.3002616582671,
+        473.34738044819824,
+        439.8093884727641,
+        516.8318111764056,
+        423.36527616290186,
+        536.5747423690991,
+        413.5188016186985,
+        546.9210379561555,
+        399.2739018973916
+      ],
+      "attributes": [
+        {
+          "spec_id": 237,
+          "value": "L1"
+        },
+        {
+          "spec_id": 238,
+          "value": "dashed"
+        },
+        {
+          "spec_id": 239,
+          "value": "white"
+        },
+        {
+          "spec_id": 240,
+          "value": "single"
+        }
+      ],
+      "elements": []
+    },
+    {
+      "id": 16599,
+      "label_id": 1126,
+      "type": "polyline",
+      "frame": 1,
+      "group": 0,
+      "source": "manual",
+      "score": 1.0,
+      "occluded": false,
+      "outside": false,
+      "z_order": 0,
+      "rotation": 0.0,
+      "points": [
+        1151.041015625,
+        715.806640625,
+        870.5425703925648,
+        531.6319668538308,
+        759.8841741484466,
+        463.81902208027896,
+        704.9402768489672,
+        433.30319693217825,
+        679.2021819008223,
+        421.7441722548683,
+        658.3959374816659,
+        415.1940582710595,
+        636.6649710883212,
+        410.57044840013623,
+        616.8605088078657,
+        405.7927182001804
+      ],
+      "attributes": [
+        {
+          "spec_id": 237,
+          "value": "L1"
+        },
+        {
+          "spec_id": 238,
+          "value": "solid"
+        },
+        {
+          "spec_id": 239,
+          "value": "white"
+        },
+        {
+          "spec_id": 240,
+          "value": "single"
+        }
+      ],
+      "elements": []
+    },
+    {
+      "id": 16643,
+      "label_id": 1129,
+      "type": "polygon",
+      "frame": 1,
+      "group": 0,
+      "source": "manual",
+      "score": 1.0,
+      "occluded": false,
+      "outside": false,
+      "z_order": 0,
+      "rotation": 0.0,
+      "points": [
+        419.75812130066333,
+        720.0,
+        421.4052734375,
+        717.6328125,
+        419.18359375,
+        719.5751953125,
+        451.3857421875,
+        672.3837890625,
+        516.3427734375,
+        567.1748046875,
+        545.728515625,
+        524.671875,
+        569.328125,
+        488.771484375,
+        595.427734375,
+        448.171875,
+        600.728515625,
+        425.9716796875,
+        594.828125,
+        414.771484375,
+        574.1279296875,
+        402.9716796875,
+        564.4714811047252,
+        397.5829588864326,
+        585.5634161116232,
+        400.4993021659211,
+        607.5354798259013,
+        403.07919223021963,
+        655.951416699243,
+        416.36562606135885,
+        682.4382880260437,
+        423.20233473175176,
+        710.4300952236863,
+        436.1017850532462,
+        885.862619596006,
+        542.7802392120011,
+        1150.2091674886615,
+        720.0
+      ],
+      "attributes": [
+        {
+          "spec_id": 241,
+          "value": "direct"
+        }
+      ],
+      "elements": []
+    },
+    {
+      "id": 16601,
+      "label_id": 1126,
+      "type": "polyline",
+      "frame": 2,
+      "group": 0,
+      "source": "manual",
+      "score": 1.0,
+      "occluded": false,
+      "outside": false,
+      "z_order": 0,
+      "rotation": 0.0,
+      "points": [
+        697.1953125,
+        463.146484375,
+        643.3098235028301,
+        423.01051258984444,
+        619.8974473430499,
+        404.057636650974,
+        596.8566962016776,
+        385.8480107489231
+      ],
+      "attributes": [
+        {
+          "spec_id": 237,
+          "value": "L1"
+        },
+        {
+          "spec_id": 238,
+          "value": "dashed"
+        },
+        {
+          "spec_id": 239,
+          "value": "white"
+        },
+        {
+          "spec_id": 240,
+          "value": "single"
+        }
+      ],
+      "elements": []
+    },
+    {
+      "id": 16602,
+      "label_id": 1126,
+      "type": "polyline",
+      "frame": 2,
+      "group": 0,
+      "source": "manual",
+      "score": 1.0,
+      "occluded": false,
+      "outside": false,
+      "z_order": 0,
+      "rotation": 0.0,
+      "points": [
+        932.0,
+        473.2999999999993,
+        703.4996559251813,
+        404.4129597918327,
+        674.2291786844726,
+        390.7374089498626
+      ],
+      "attributes": [
+        {
+          "spec_id": 237,
+          "value": "L2"
+        },
+        {
+          "spec_id": 238,
+          "value": "dashed"
+        },
+        {
+          "spec_id": 239,
+          "value": "white"
+        },
+        {
+          "spec_id": 240,
+          "value": "single"
+        }
+      ],
+      "elements": []
+    },
+    {
+      "id": 16603,
+      "label_id": 1126,
+      "type": "polyline",
+      "frame": 3,
+      "group": 0,
+      "source": "manual",
+      "score": 1.0,
+      "occluded": false,
+      "outside": false,
+      "z_order": 0,
+      "rotation": 0.0,
+      "points": [
+        712.716796875,
+        533.025390625,
+        636.1254102614585,
+        389.8325261989339,
+        616.8775347898336,
+        354.8000608076727,
+        607.6865077480179,
+        332.0222981388288,
+        604.3564254864905,
+        326.49436158469325
+      ],
+      "attributes": [
+        {
+          "spec_id": 237,
+          "value": "L1"
+        },
+        {
+          "spec_id": 238,
+          "value": "dashed"
+        },
+        {
+          "spec_id": 239,
+          "value": "white"
+        },
+        {
+          "spec_id": 240,
+          "value": "single"
+        }
+      ],
+      "elements": []
+    },
+    {
+      "id": 16604,
+      "label_id": 1126,
+      "type": "polyline",
+      "frame": 3,
+      "group": 0,
+      "source": "manual",
+      "score": 1.0,
+      "occluded": false,
+      "outside": false,
+      "z_order": 0,
+      "rotation": 0.0,
+      "points": [
+        1270.6171875,
+        532.822265625,
+        1058.183778680468,
+        466.1562273366726,
+        903.460611900704,
+        417.89851936999185,
+        789.532620927821,
+        381.0833607150016,
+        718.937066696155,
+        356.8052560884644,
+        674.9578771677589,
+        342.52694455605524,
+        664.21183085765,
+        335.8604158266389
+      ],
+      "attributes": [
+        {
+          "spec_id": 237,
+          "value": "L1"
+        },
+        {
+          "spec_id": 238,
+          "value": "solid"
+        },
+        {
+          "spec_id": 239,
+          "value": "white"
+        },
+        {
+          "spec_id": 240,
+          "value": "double"
+        }
+      ],
+      "elements": []
+    },
+    {
+      "id": 16605,
+      "label_id": 1126,
+      "type": "polyline",
+      "frame": 5,
+      "group": 0,
+      "source": "manual",
+      "score": 1.0,
+      "occluded": false,
+      "outside": false,
+      "z_order": 0,
+      "rotation": 0.0,
+      "points": [
+        441.67578125,
+        415.859375,
+        468.4258757327043,
+        396.78299775278356,
+        493.1017150369298,
+        376.461718325776,
+        506.5801146568847,
+        357.7993188519904
+      ],
+      "attributes": [
+        {
+          "spec_id": 237,
+          "value": "L1"
+        },
+        {
+          "spec_id": 238,
+          "value": "solid"
+        },
+        {
+          "spec_id": 239,
+          "value": "yellow"
+        },
+        {
+          "spec_id": 240,
+          "value": "single"
+        }
+      ],
+      "elements": []
+    },
+    {
+      "id": 16607,
+      "label_id": 1126,
+      "type": "polyline",
+      "frame": 6,
+      "group": 0,
+      "source": "manual",
+      "score": 1.0,
+      "occluded": false,
+      "outside": false,
+      "z_order": 0,
+      "rotation": 0.0,
+      "points": [
+        1187.689453125,
+        448.939453125,
+        998.498387464093,
+        380.1417398559097,
+        881.1133900389941,
+        334.1337005720816,
+        800.4488277058481,
+        302.5300474191681
+      ],
+      "attributes": [
+        {
+          "spec_id": 237,
+          "value": "L1"
+        },
+        {
+          "spec_id": 238,
+          "value": "solid"
+        },
+        {
+          "spec_id": 239,
+          "value": "white"
+        },
+        {
+          "spec_id": 240,
+          "value": "single"
+        }
+      ],
+      "elements": []
+    },
+    {
+      "id": 16606,
+      "label_id": 1126,
+      "type": "polyline",
+      "frame": 6,
+      "group": 0,
+      "source": "manual",
+      "score": 1.0,
+      "occluded": false,
+      "outside": false,
+      "z_order": 0,
+      "rotation": 0.0,
+      "points": [
+        757.708984375,
+        522.896484375,
+        716.8603899789669,
+        350.0430225674245,
+        693.6413794992768,
+        270.066430915158
+      ],
+      "attributes": [
+        {
+          "spec_id": 237,
+          "value": "L1"
+        },
+        {
+          "spec_id": 238,
+          "value": "solid"
+        },
+        {
+          "spec_id": 239,
+          "value": "white"
+        },
+        {
+          "spec_id": 240,
+          "value": "single"
+        }
+      ],
+      "elements": []
+    },
+    {
+      "id": 16610,
+      "label_id": 1126,
+      "type": "polyline",
+      "frame": 7,
+      "group": 0,
+      "source": "manual",
+      "score": 1.0,
+      "occluded": false,
+      "outside": false,
+      "z_order": 0,
+      "rotation": 0.0,
+      "points": [
+        417.0625,
+        293.0,
+        449.43170026827283,
+        288.6447608019116,
+        481.2000000000007,
+        282.0
+      ],
+      "attributes": [
+        {
+          "spec_id": 237,
+          "value": "L1"
+        },
+        {
+          "spec_id": 238,
+          "value": "dashed"
+        },
+        {
+          "spec_id": 239,
+          "value": "white"
+        },
+        {
+          "spec_id": 240,
+          "value": "single"
+        }
+      ],
+      "elements": []
+    },
+    {
+      "id": 16612,
+      "label_id": 1126,
+      "type": "polyline",
+      "frame": 7,
+      "group": 0,
+      "source": "manual",
+      "score": 1.0,
+      "occluded": false,
+      "outside": false,
+      "z_order": 0,
+      "rotation": 0.0,
+      "points": [
+        760.1171875,
+        442.833984375,
+        687.8796250469095,
+        361.99651314770745,
+        646.1714025185756,
+        309.96873040618084
+      ],
+      "attributes": [
+        {
+          "spec_id": 237,
+          "value": "L1"
+        },
+        {
+          "spec_id": 238,
+          "value": "dashed"
+        },
+        {
+          "spec_id": 239,
+          "value": "white"
+        },
+        {
+          "spec_id": 240,
+          "value": "single"
+        }
+      ],
+      "elements": []
+    },
+    {
+      "id": 16611,
+      "label_id": 1126,
+      "type": "polyline",
+      "frame": 7,
+      "group": 0,
+      "source": "manual",
+      "score": 1.0,
+      "occluded": false,
+      "outside": false,
+      "z_order": 0,
+      "rotation": 0.0,
+      "points": [
+        2.107421875,
+        320.888671875,
+        184.20427576007933,
+        302.6783316289366,
+        330.6245330133097,
+        288.55658092938756,
+        418.69966237629706,
+        279.2659554691563
+      ],
+      "attributes": [
+        {
+          "spec_id": 237,
+          "value": "L1"
+        },
+        {
+          "spec_id": 238,
+          "value": "solid"
+        },
+        {
+          "spec_id": 239,
+          "value": "white"
+        },
+        {
+          "spec_id": 240,
+          "value": "single"
+        }
+      ],
+      "elements": []
+    },
+    {
+      "id": 16613,
+      "label_id": 1126,
+      "type": "polyline",
+      "frame": 7,
+      "group": 0,
+      "source": "manual",
+      "score": 1.0,
+      "occluded": false,
+      "outside": false,
+      "z_order": 0,
+      "rotation": 0.0,
+      "points": [
+        626.849609375,
+        289.388671875,
+        616.059626878985,
+        275.8896340881256,
+        609.249627023306,
+        266.8896342788612
+      ],
+      "attributes": [
+        {
+          "spec_id": 237,
+          "value": "L1"
+        },
+        {
+          "spec_id": 238,
+          "value": "dashed"
+        },
+        {
+          "spec_id": 239,
+          "value": "white"
+        },
+        {
+          "spec_id": 240,
+          "value": "single"
+        }
+      ],
+      "elements": []
+    },
+    {
+      "id": 16647,
+      "label_id": 1129,
+      "type": "polygon",
+      "frame": 7,
+      "group": 0,
+      "source": "manual",
+      "score": 1.0,
+      "occluded": false,
+      "outside": false,
+      "z_order": 0,
+      "rotation": 0.0,
+      "points": [
+        795.0300192604518,
+        500.1188249939114,
+        743.2392578125,
+        429.22265625,
+        665.130859375,
+        333.205078125,
+        623.8388671875,
+        287.4345703125,
+        602.943359375,
+        253.6044921875,
+        599.6361967413286,
+        243.50840359366157,
+        610.048245722177,
+        244.32069110280645,
+        638.3293271687235,
+        255.8026560497692,
+        639.7934703498795,
+        272.1394115447765,
+        649.4259912785401,
+        279.6142477854173,
+        650.8901344596961,
+        298.1857481358729,
+        659.1355723746292,
+        295.95100328042463,
+        692.19438420179,
+        295.5657024432785,
+        700.3627619492945,
+        300.42049299132304,
+        708.5311396967991,
+        297.41514646158066,
+        708.5311396967991,
+        284.7772790031777,
+        752.7636758012068,
+        298.57104897301906,
+        844.9276360466265,
+        301.8846361724791,
+        949.3441629133031,
+        305.5835242090852,
+        988.3366076325201,
+        307.8182690645335,
+        933.7009489251595,
+        310.8236155942759,
+        916.6706519232885,
+        313.751901956588,
+        854.9454578124332,
+        311.5171571011397,
+        844.5423352094804,
+        316.75724848633035,
+        853.4813146312772,
+        322.30558054123867,
+        1280.0,
+        416.81948974119587,
+        1280.0,
+        542.6896114442607,
+        1104.697460450736,
+        526.3609038939758,
+        901.7209794420069,
+        507.2499823715152
+      ],
+      "attributes": [
+        {
+          "spec_id": 241,
+          "value": "alternative"
+        }
+      ],
+      "elements": []
+    },
+    {
+      "id": 16646,
+      "label_id": 1129,
+      "type": "polygon",
+      "frame": 7,
+      "group": 0,
+      "source": "manual",
+      "score": 1.0,
+      "occluded": false,
+      "outside": false,
+      "z_order": 0,
+      "rotation": 0.0,
+      "points": [
+        795.0300192604518,
+        500.1188249939114,
+        743.2392578125,
+        429.22265625,
+        665.130859375,
+        333.205078125,
+        623.8388671875,
+        287.4345703125,
+        602.943359375,
+        253.6044921875,
+        599.6361967413286,
+        243.50840359366157,
+        590.6044272140061,
+        242.80379746032486,
+        572.4267578125,
+        267.134765625,
+        522.34765625,
+        297.6435546875,
+        355.416015625,
+        372.474609375,
+        48.32819812840353,
+        498.8714040247687,
+        96.21104930372712,
+        497.00098010341935,
+        245.24541311195753,
+        490.8361667090776,
+        386.88200084697746,
+        487.984940514194,
+        600.8010256306625,
+        492.45443022509244,
+        752.9948563034941,
+        497.309220773137
+      ],
+      "attributes": [
+        {
+          "spec_id": 241,
+          "value": "direct"
+        }
+      ],
+      "elements": []
+    },
+    {
+      "id": 16645,
+      "label_id": 1129,
+      "type": "polygon",
+      "frame": 7,
+      "group": 0,
+      "source": "manual",
+      "score": 1.0,
+      "occluded": false,
+      "outside": false,
+      "z_order": 0,
+      "rotation": 0.0,
+      "points": [
+        590.6044272140061,
+        242.80379746032486,
+        572.4267578125,
+        267.134765625,
+        522.34765625,
+        297.6435546875,
+        355.416015625,
+        372.474609375,
+        48.32819812840353,
+        498.8714040247687,
+        0.0,
+        500.75922421684663,
+        0.0,
+        321.2834249785974,
+        423.1002795387394,
+        278.07304443683097,
+        474.8076518837879,
+        271.44587003791275,
+        526.4379640614061,
+        271.44587003791275,
+        550.5577964667718,
+        249.86902315771476,
+        566.5863112920615,
+        240.93004373591793
+      ],
+      "attributes": [
+        {
+          "spec_id": 241,
+          "value": "alternative"
+        }
+      ],
+      "elements": []
+    },
+    {
+      "id": 16608,
+      "label_id": 1126,
+      "type": "polyline",
+      "frame": 7,
+      "group": 0,
+      "source": "manual",
+      "score": 1.0,
+      "occluded": false,
+      "outside": false,
+      "z_order": 0,
+      "rotation": 0.0,
+      "points": [
+        1279.26953125,
+        481.927734375,
+        889.345250534323,
+        354.7788892909848,
+        771.4431988257602,
+        318.56061196874725
+      ],
+      "attributes": [
+        {
+          "spec_id": 237,
+          "value": "L1"
+        },
+        {
+          "spec_id": 238,
+          "value": "solid"
+        },
+        {
+          "spec_id": 239,
+          "value": "white"
+        },
+        {
+          "spec_id": 240,
+          "value": "single"
+        }
+      ],
+      "elements": []
+    },
+    {
+      "id": 16609,
+      "label_id": 1126,
+      "type": "polyline",
+      "frame": 7,
+      "group": 0,
+      "source": "manual",
+      "score": 1.0,
+      "occluded": false,
+      "outside": false,
+      "z_order": 0,
+      "rotation": 0.0,
+      "points": [
+        39.548828125,
+        358.447265625,
+        268.39912510208524,
+        317.6518373567378,
+        411.6797425701625,
+        294.2692365893745
+      ],
+      "attributes": [
+        {
+          "spec_id": 237,
+          "value": "L1"
+        },
+        {
+          "spec_id": 238,
+          "value": "solid"
+        },
+        {
+          "spec_id": 239,
+          "value": "white"
+        },
+        {
+          "spec_id": 240,
+          "value": "single"
+        }
+      ],
+      "elements": []
+    },
+    {
+      "id": 16650,
+      "label_id": 1129,
+      "type": "polygon",
+      "frame": 8,
+      "group": 0,
+      "source": "manual",
+      "score": 1.0,
+      "occluded": false,
+      "outside": false,
+      "z_order": 0,
+      "rotation": 0.0,
+      "points": [
+        527.2690373989699,
+        665.09016879909,
+        622.1513671875,
+        504.439453125,
+        689.9806907201273,
+        395.0262217933796,
+        689.25658446337,
+        394.83209969050586,
+        688.2727773030019,
+        392.11491800949443,
+        686.0751953125,
+        394.3125,
+        675.4765625,
+        394.9541015625,
+        674.5126953125,
+        398.80859375,
+        642.71484375,
+        402.341796875,
+        567.556640625,
+        420.328125,
+        517.7724609375,
+        437.3515625,
+        491.1142578125,
+        448.5927734375,
+        459.958984375,
+        461.76171875,
+        452.5712890625,
+        499.01953125,
+        461.8857421875,
+        536.919921875,
+        473.4482421875,
+        566.46875,
+        482.171875,
+        610.6259765625,
+        479.929412291729,
+        663.1097450077359,
+        502.2237915785772,
+        663.3629104346437
+      ],
+      "attributes": [
+        {
+          "spec_id": 241,
+          "value": "direct"
+        }
+      ],
+      "elements": []
+    },
+    {
+      "id": 16614,
+      "label_id": 1126,
+      "type": "polyline",
+      "frame": 8,
+      "group": 0,
+      "source": "manual",
+      "score": 1.0,
+      "occluded": false,
+      "outside": false,
+      "z_order": 0,
+      "rotation": 0.0,
+      "points": [
+        602.78125,
+        535.001953125,
+        630.6113691569226,
+        490.8808286242238,
+        657.0027830624786,
+        451.2697155714268,
+        667.7992705692996,
+        432.33987414280637
+      ],
+      "attributes": [
+        {
+          "spec_id": 237,
+          "value": "L1"
+        },
+        {
+          "spec_id": 238,
+          "value": "dashed"
+        },
+        {
+          "spec_id": 239,
+          "value": "white"
+        },
+        {
+          "spec_id": 240,
+          "value": "single"
+        }
+      ],
+      "elements": []
+    },
+    {
+      "id": 16615,
+      "label_id": 1126,
+      "type": "polyline",
+      "frame": 8,
+      "group": 0,
+      "source": "manual",
+      "score": 1.0,
+      "occluded": false,
+      "outside": false,
+      "z_order": 0,
+      "rotation": 0.0,
+      "points": [
+        469.578125,
+        657.39453125,
+        466.13807496587106,
+        576.1273875715124,
+        446.78889956613057,
+        505.6103927813456,
+        455.8185147526747,
+        459.60235349751383,
+        505.69638911645234,
+        442.4030864755223
+      ],
+      "attributes": [
+        {
+          "spec_id": 237,
+          "value": "L2"
+        },
+        {
+          "spec_id": 238,
+          "value": "solid"
+        },
+        {
+          "spec_id": 239,
+          "value": "white"
+        },
+        {
+          "spec_id": 240,
+          "value": "double"
+        }
+      ],
+      "elements": []
+    },
+    {
+      "id": 16649,
+      "label_id": 1129,
+      "type": "polygon",
+      "frame": 8,
+      "group": 0,
+      "source": "manual",
+      "score": 1.0,
+      "occluded": false,
+      "outside": false,
+      "z_order": 0,
+      "rotation": 0.0,
+      "points": [
+        688.2727773030019,
+        392.11491800949443,
+        686.0751953125,
+        394.3125,
+        675.4765625,
+        394.9541015625,
+        674.5126953125,
+        398.80859375,
+        642.71484375,
+        402.341796875,
+        567.556640625,
+        420.328125,
+        517.7724609375,
+        437.3515625,
+        491.1142578125,
+        448.5927734375,
+        459.958984375,
+        461.76171875,
+        452.5712890625,
+        499.01953125,
+        461.8857421875,
+        536.919921875,
+        473.4482421875,
+        566.46875,
+        482.171875,
+        610.6259765625,
+        479.929412291729,
+        663.1097450077359,
+        356.8684660547624,
+        661.7123176678706,
+        265.77637773856077,
+        664.8071791055681,
+        199.64950501977728,
+        667.489392351572,
+        168.80405269073526,
+        665.21982729726,
+        99.68548058218039,
+        661.5059935720255,
+        37.06611749278636,
+        659.4427526135605,
+        1.1657248155061097,
+        661.0933453803318,
+        0.0,
+        660.877470414498,
+        0.0,
+        526.1203750535497,
+        16.0210597164496,
+        518.936043342137,
+        61.102874658896326,
+        528.2206276552279,
+        119.18310763966838,
+        517.9044228629064,
+        155.59931055656307,
+        495.6214205114902,
+        167.35978401981083,
+        481.90086813770176,
+        167.66927016358022,
+        447.6510682271946,
+        167.8755942594271,
+        419.28150504830955,
+        176.5412062849773,
+        418.55937071284643,
+        259.07084462355124,
+        414.7423749396876,
+        420.00363938377086,
+        407.1083833933699,
+        463.0222133677544,
+        405.8704388182905,
+        554.1143016839542,
+        402.05344304513164,
+        619.415878019352,
+        398.6490954636647,
+        656.1415670800179,
+        395.554234025969,
+        651.8087610672428,
+        391.73723825281013,
+        687.0901814569825,
+        388.84870091095945
+      ],
+      "attributes": [
+        {
+          "spec_id": 241,
+          "value": "alternative"
+        }
+      ],
+      "elements": []
+    },
+    {
+      "id": 16651,
+      "label_id": 1129,
+      "type": "polygon",
+      "frame": 8,
+      "group": 0,
+      "source": "manual",
+      "score": 1.0,
+      "occluded": false,
+      "outside": false,
+      "z_order": 0,
+      "rotation": 0.0,
+      "points": [
+        527.2690373989699,
+        665.09016879909,
+        622.1513671875,
+        504.439453125,
+        689.9806907201273,
+        395.0262217933796,
+        713.4996657253268,
+        401.3313087096685,
+        714.9439343962513,
+        392.45937258827325,
+        722.0621157029545,
+        392.2530484924264,
+        740.1154740895163,
+        390.49929367773075,
+        755.486619230076,
+        391.015103917347,
+        754.9708089904598,
+        399.16490570328097,
+        760.8510457220837,
+        423.5111490131603,
+        814.4953106421581,
+        446.2067995562684,
+        1032.1672317601478,
+        572.0644980225952,
+        1280.0,
+        701.5449483608554,
+        1280.0,
+        720.0,
+        1094.4009826796955,
+        720.0,
+        1087.3589273990692,
+        718.3482819777182,
+        1024.7395643096752,
+        708.3415633291661,
+        968.3099240956744,
+        700.0885994953078,
+        834.6119099871848,
+        684.7174543547499,
+        767.0407685974769,
+        690.7008531342963,
+        721.3399813674914,
+        682.6542133962848,
+        633.8585647286018,
+        672.4411706518858
+      ],
+      "attributes": [
+        {
+          "spec_id": 241,
+          "value": "alternative"
+        }
+      ],
+      "elements": []
+    },
+    {
+      "id": 16616,
+      "label_id": 1126,
+      "type": "polyline",
+      "frame": 9,
+      "group": 0,
+      "source": "manual",
+      "score": 1.0,
+      "occluded": false,
+      "outside": false,
+      "z_order": 0,
+      "rotation": 0.0,
+      "points": [
+        444.453125,
+        606.458984375,
+        542.5310679827271,
+        377.31572377851626
+      ],
+      "attributes": [
+        {
+          "spec_id": 237,
+          "value": "L1"
+        },
+        {
+          "spec_id": 238,
+          "value": "solid"
+        },
+        {
+          "spec_id": 239,
+          "value": "white"
+        },
+        {
+          "spec_id": 240,
+          "value": "single"
+        }
+      ],
+      "elements": []
+    },
+    {
+      "id": 16617,
+      "label_id": 1126,
+      "type": "polyline",
+      "frame": 9,
+      "group": 0,
+      "source": "manual",
+      "score": 1.0,
+      "occluded": false,
+      "outside": false,
+      "z_order": 0,
+      "rotation": 0.0,
+      "points": [
+        80.677734375,
+        654.607421875,
+        536.7356025897025,
+        318.0236547575769
+      ],
+      "attributes": [
+        {
+          "spec_id": 237,
+          "value": "L2"
+        },
+        {
+          "spec_id": 238,
+          "value": "solid"
+        },
+        {
+          "spec_id": 239,
+          "value": "white"
+        },
+        {
+          "spec_id": 240,
+          "value": "single"
+        }
+      ],
+      "elements": []
+    },
+    {
+      "id": 16654,
+      "label_id": 1129,
+      "type": "polygon",
+      "frame": 9,
+      "group": 0,
+      "source": "manual",
+      "score": 1.0,
+      "occluded": false,
+      "outside": false,
+      "z_order": 0,
+      "rotation": 0.0,
+      "points": [
+        1190.6623627919544,
+        663.3258271799787,
+        1001.4853515625,
+        540.103515625,
+        793.4228515625,
+        404.4775390625,
+        686.8507110987211,
+        298.59962179653485,
+        833.6468157583568,
+        301.7711425762209,
+        926.629569216364,
+        302.2485893205503,
+        1043.9621066351356,
+        334.4762445627348,
+        1146.2550716075511,
+        359.4228369539069,
+        1280.0,
+        390.9992044730152,
+        1280.0,
+        684.3464477406105
+      ],
+      "attributes": [
+        {
+          "spec_id": 241,
+          "value": "alternative"
+        }
+      ],
+      "elements": []
+    },
+    {
+      "id": 16653,
+      "label_id": 1129,
+      "type": "polygon",
+      "frame": 9,
+      "group": 0,
+      "source": "manual",
+      "score": 1.0,
+      "occluded": false,
+      "outside": false,
+      "z_order": 0,
+      "rotation": 0.0,
+      "points": [
+        1190.6623627919544,
+        663.3258271799787,
+        1001.4853515625,
+        540.103515625,
+        793.4228515625,
+        404.4775390625,
+        686.8507110987211,
+        298.59962179653485,
+        678.954070595868,
+        298.42901536592035,
+        579.261987665408,
+        297.65993468758097,
+        542.6884765625,
+        387.560546875,
+        446.90390210228543,
+        606.6930046318157,
+        545.6270672420887,
+        603.6368466780204,
+        832.8112839557816,
+        596.7138688852556,
+        962.6767984131784,
+        607.9338673769798,
+        1134.3189029993355,
+        650.068542563984
+      ],
+      "attributes": [
+        {
+          "spec_id": 241,
+          "value": "direct"
+        }
+      ],
+      "elements": []
+    },
+    {
+      "id": 16652,
+      "label_id": 1129,
+      "type": "polygon",
+      "frame": 9,
+      "group": 0,
+      "source": "manual",
+      "score": 1.0,
+      "occluded": false,
+      "outside": false,
+      "z_order": 0,
+      "rotation": 0.0,
+      "points": [
+        579.261987665408,
+        297.65993468758097,
+        542.6884765625,
+        387.560546875,
+        446.90390210228543,
+        606.6930046318157,
+        418.38750987849744,
+        607.5757823187323,
+        283.74752797781366,
+        621.302376218182,
+        225.26030179755253,
+        634.5515233733022,
+        81.19074669637666,
+        653.5300314603664,
+        0.0,
+        650.971010790854,
+        0.0,
+        507.99040548042285,
+        375.53666457500003,
+        358.22922009308604,
+        442.1404854088487,
+        332.8051809575845,
+        516.2640924658754,
+        305.94880158909655,
+        535.7200472972672,
+        303.9196529257006,
+        555.1760021286609,
+        297.4741218772633
+      ],
+      "attributes": [
+        {
+          "spec_id": 241,
+          "value": "alternative"
+        }
+      ],
+      "elements": []
+    },
+    {
+      "id": 16618,
+      "label_id": 1126,
+      "type": "polyline",
+      "frame": 10,
+      "group": 0,
+      "source": "manual",
+      "score": 1.0,
+      "occluded": false,
+      "outside": false,
+      "z_order": 0,
+      "rotation": 0.0,
+      "points": [
+        125.08142230906715,
+        720.0,
+        480.59644065764223,
+        453.9806315883725,
+        509.37865279068865,
+        429.9438737855089
+      ],
+      "attributes": [
+        {
+          "spec_id": 237,
+          "value": "L1"
+        },
+        {
+          "spec_id": 238,
+          "value": "solid"
+        },
+        {
+          "spec_id": 239,
+          "value": "yellow"
+        },
+        {
+          "spec_id": 240,
+          "value": "double"
+        }
+      ],
+      "elements": []
+    },
+    {
+      "id": 16656,
+      "label_id": 1129,
+      "type": "polygon",
+      "frame": 10,
+      "group": 0,
+      "source": "manual",
+      "score": 1.0,
+      "occluded": false,
+      "outside": false,
+      "z_order": 0,
+      "rotation": 0.0,
+      "points": [
+        865.8798518032236,
+        720.0,
+        845.4453125,
+        675.6181640625,
+        754.9404296875,
+        576.15234375,
+        687.375,
+        508.9462890625,
+        641.49609375,
+        467.1884765625,
+        616.9423828125,
+        447.654296875,
+        592.9275911203622,
+        415.7450793382104,
+        520.1080647563795,
+        417.07390279204265,
+        274.9912109375,
+        599.0166015625,
+        129.70311192103873,
+        720.0
+      ],
+      "attributes": [
+        {
+          "spec_id": 241,
+          "value": "direct"
+        }
+      ],
+      "elements": []
+    },
+    {
+      "id": 16620,
+      "label_id": 1126,
+      "type": "polyline",
+      "frame": 10,
+      "group": 0,
+      "source": "manual",
+      "score": 1.0,
+      "occluded": false,
+      "outside": false,
+      "z_order": 0,
+      "rotation": 0.0,
+      "points": [
+        261.365234375,
+        477.255859375,
+        305.6648294541046,
+        464.7101258227958,
+        377.0710250384109,
+        443.48962952116926
+      ],
+      "attributes": [
+        {
+          "spec_id": 237,
+          "value": "L1"
+        },
+        {
+          "spec_id": 238,
+          "value": "dashed"
+        },
+        {
+          "spec_id": 239,
+          "value": "white"
+        },
+        {
+          "spec_id": 240,
+          "value": "single"
+        }
+      ],
+      "elements": []
+    },
+    {
+      "id": 16619,
+      "label_id": 1126,
+      "type": "polyline",
+      "frame": 10,
+      "group": 0,
+      "source": "manual",
+      "score": 1.0,
+      "occluded": false,
+      "outside": false,
+      "z_order": 0,
+      "rotation": 0.0,
+      "points": [
+        784.69140625,
+        602.8046875,
+        702.3075908181017,
+        525.4121548217918,
+        634.3669042106485,
+        463.9802216557364,
+        609.4018225176187,
+        438.1235299022446
+      ],
+      "attributes": [
+        {
+          "spec_id": 237,
+          "value": "L1"
+        },
+        {
+          "spec_id": 238,
+          "value": "dashed"
+        },
+        {
+          "spec_id": 239,
+          "value": "white"
+        },
+        {
+          "spec_id": 240,
+          "value": "single"
+        }
+      ],
+      "elements": []
+    },
+    {
+      "id": 16655,
+      "label_id": 1129,
+      "type": "polygon",
+      "frame": 10,
+      "group": 0,
+      "source": "manual",
+      "score": 1.0,
+      "occluded": false,
+      "outside": false,
+      "z_order": 0,
+      "rotation": 0.0,
+      "points": [
+        520.1080647563795,
+        417.07390279204265,
+        274.9912109375,
+        599.0166015625,
+        129.70311192103873,
+        720.0,
+        0.0,
+        720.0,
+        0.0,
+        521.9867470559384,
+        188.43095084824563,
+        476.4830748485383,
+        273.6810592228976,
+        447.844366566429,
+        404.88630414326326,
+        419.2056582843179,
+        512.7809725549341,
+        417.20760886928656
+      ],
+      "attributes": [
+        {
+          "spec_id": 241,
+          "value": "alternative"
+        }
+      ],
+      "elements": []
+    },
+    {
+      "id": 16657,
+      "label_id": 1129,
+      "type": "polygon",
+      "frame": 10,
+      "group": 0,
+      "source": "manual",
+      "score": 1.0,
+      "occluded": false,
+      "outside": false,
+      "z_order": 0,
+      "rotation": 0.0,
+      "points": [
+        865.8798518032236,
+        720.0,
+        845.4453125,
+        675.6181640625,
+        754.9404296875,
+        576.15234375,
+        687.375,
+        508.9462890625,
+        641.49609375,
+        467.1884765625,
+        616.9423828125,
+        447.654296875,
+        592.9275911203622,
+        415.7450793382104,
+        695.2694857944261,
+        413.8775265109034,
+        872.4298672605019,
+        471.8209595467997,
+        1176.1333783452046,
+        562.399199694868,
+        1280.0,
+        600.1998390512035,
+        1280.0,
+        720.0
+      ],
+      "attributes": [
+        {
+          "spec_id": 241,
+          "value": "alternative"
+        }
+      ],
+      "elements": []
+    },
+    {
+      "id": 16659,
+      "label_id": 1129,
+      "type": "polygon",
+      "frame": 11,
+      "group": 0,
+      "source": "manual",
+      "score": 1.0,
+      "occluded": false,
+      "outside": false,
+      "z_order": 0,
+      "rotation": 0.0,
+      "points": [
+        625.4550495926014,
+        624.1549239045562,
+        617.8681640625,
+        605.8203125,
+        585.251953125,
+        507.1318359375,
+        570.7353515625,
+        453.904296875,
+        545.6455078125,
+        393.3291015625,
+        538.4938476393436,
+        371.7719216359874,
+        522.5536013619621,
+        372.18535740104016,
+        484.8232421875,
+        392.2958984375,
+        408.5888671875,
+        434.0751953125,
+        171.98471133747262,
+        626.6836076080326,
+        234.18628245245418,
+        620.6090393194372,
+        359.06437089188694,
+        614.2152811913384,
+        523.703642690436,
+        613.0830531894862
+      ],
+      "attributes": [
+        {
+          "spec_id": 241,
+          "value": "direct"
+        }
+      ],
+      "elements": []
+    },
+    {
+      "id": 16621,
+      "label_id": 1126,
+      "type": "polyline",
+      "frame": 11,
+      "group": 0,
+      "source": "manual",
+      "score": 1.0,
+      "occluded": false,
+      "outside": false,
+      "z_order": 0,
+      "rotation": 0.0,
+      "points": [
+        567.939453125,
+        436.734375,
+        552.9028189466917,
+        404.8334658712447,
+        542.8487270711994,
+        386.01564685294215
+      ],
+      "attributes": [
+        {
+          "spec_id": 237,
+          "value": "L1"
+        },
+        {
+          "spec_id": 238,
+          "value": "dashed"
+        },
+        {
+          "spec_id": 239,
+          "value": "white"
+        },
+        {
+          "spec_id": 240,
+          "value": "single"
+        }
+      ],
+      "elements": []
+    },
+    {
+      "id": 16624,
+      "label_id": 1126,
+      "type": "polyline",
+      "frame": 11,
+      "group": 0,
+      "source": "manual",
+      "score": 1.0,
+      "occluded": false,
+      "outside": false,
+      "z_order": 0,
+      "rotation": 0.0,
+      "points": [
+        717.232421875,
+        433.12890625,
+        657.1233670676702,
+        415.1897621360913,
+        627.5376395942985,
+        403.67676411477805,
+        607.7245732320371,
+        395.77831198387867,
+        591.9276689702383,
+        389.0847084831148
+      ],
+      "attributes": [
+        {
+          "spec_id": 237,
+          "value": "L1"
+        },
+        {
+          "spec_id": 238,
+          "value": "dashed"
+        },
+        {
+          "spec_id": 239,
+          "value": "white"
+        },
+        {
+          "spec_id": 240,
+          "value": "single"
+        }
+      ],
+      "elements": []
+    },
+    {
+      "id": 16623,
+      "label_id": 1126,
+      "type": "polyline",
+      "frame": 11,
+      "group": 0,
+      "source": "manual",
+      "score": 1.0,
+      "occluded": false,
+      "outside": false,
+      "z_order": 0,
+      "rotation": 0.0,
+      "points": [
+        472.62521604916765,
+        385.77607534608615,
+        453.8830258849557,
+        393.8305702926882,
+        405.24626793816424,
+        409.93956018589597,
+        320.828125,
+        438.75
+      ],
+      "attributes": [
+        {
+          "spec_id": 237,
+          "value": "L1"
+        },
+        {
+          "spec_id": 238,
+          "value": "dashed"
+        },
+        {
+          "spec_id": 239,
+          "value": "white"
+        },
+        {
+          "spec_id": 240,
+          "value": "single"
+        }
+      ],
+      "elements": []
+    },
+    {
+      "id": 16622,
+      "label_id": 1126,
+      "type": "polyline",
+      "frame": 11,
+      "group": 0,
+      "source": "manual",
+      "score": 1.0,
+      "occluded": false,
+      "outside": false,
+      "z_order": 0,
+      "rotation": 0.0,
+      "points": [
+        395.0390625,
+        441.228515625,
+        481.46967107707314,
+        395.3795116285728
+      ],
+      "attributes": [
+        {
+          "spec_id": 237,
+          "value": "L1"
+        },
+        {
+          "spec_id": 238,
+          "value": "solid"
+        },
+        {
+          "spec_id": 239,
+          "value": "white"
+        },
+        {
+          "spec_id": 240,
+          "value": "single"
+        }
+      ],
+      "elements": []
+    },
+    {
+      "id": 16658,
+      "label_id": 1129,
+      "type": "polygon",
+      "frame": 11,
+      "group": 0,
+      "source": "manual",
+      "score": 1.0,
+      "occluded": false,
+      "outside": false,
+      "z_order": 0,
+      "rotation": 0.0,
+      "points": [
+        522.5536013619621,
+        372.18535740104016,
+        484.8232421875,
+        392.2958984375,
+        408.5888671875,
+        434.0751953125,
+        171.98471133747262,
+        626.6836076080326,
+        0.0,
+        643.4795317946155,
+        0.0,
+        471.0200662690695,
+        0.014891010827341233,
+        470.8885364864527,
+        76.60678525367985,
+        448.90999292111155,
+        109.90760883752955,
+        441.5838117326657,
+        182.50340425031936,
+        447.5779599777579,
+        272.90000000000146,
+        429.5,
+        308.3805173972687,
+        421.6033175823559,
+        362.5,
+        410.2000000000007,
+        393.6306257719225,
+        400.95680696036834,
+        466.89243765639003,
+        386.97046105515255,
+        499.46064312139424,
+        372.78431020843345
+      ],
+      "attributes": [
+        {
+          "spec_id": 241,
+          "value": "alternative"
+        }
+      ],
+      "elements": []
+    },
+    {
+      "id": 16660,
+      "label_id": 1129,
+      "type": "polygon",
+      "frame": 11,
+      "group": 0,
+      "source": "manual",
+      "score": 1.0,
+      "occluded": false,
+      "outside": false,
+      "z_order": 0,
+      "rotation": 0.0,
+      "points": [
+        625.4550495926014,
+        624.1549239045562,
+        617.8681640625,
+        605.8203125,
+        585.251953125,
+        507.1318359375,
+        570.7353515625,
+        453.904296875,
+        545.6455078125,
+        393.3291015625,
+        538.4938476393436,
+        371.7719216359874,
+        568.7929578229687,
+        370.9860657349054,
+        593.7685755108541,
+        377.44642551017205,
+        611.7510202461326,
+        382.5081506949173,
+        674.6229751724404,
+        396.8941064831397,
+        709.8552465241519,
+        406.01853214511357,
+        826.0085191846174,
+        430.9275481858331,
+        920.982468045755,
+        459.2998498792731,
+        1063.7763995732985,
+        480.61237697293654,
+        1137.1714147521016,
+        482.5438247407983,
+        1250.1944099956854,
+        486.14031368785436,
+        1280.0,
+        488.3290611179764,
+        1280.0,
+        720.0,
+        1054.8862872100508,
+        720.0,
+        938.1656930150202,
+        669.4946483405274,
+        745.8867376418766,
+        637.2594511113621
+      ],
+      "attributes": [
+        {
+          "spec_id": 241,
+          "value": "alternative"
+        }
+      ],
+      "elements": []
+    },
+    {
+      "id": 16627,
+      "label_id": 1126,
+      "type": "polyline",
+      "frame": 12,
+      "group": 0,
+      "source": "manual",
+      "score": 1.0,
+      "occluded": false,
+      "outside": false,
+      "z_order": 0,
+      "rotation": 0.0,
+      "points": [
+        337.251953125,
+        503.421875,
+        443.8495934011735,
+        418.1996181225586,
+        494.6498691153138,
+        371.2857022991193
+      ],
+      "attributes": [
+        {
+          "spec_id": 237,
+          "value": "L1"
+        },
+        {
+          "spec_id": 238,
+          "value": "solid"
+        },
+        {
+          "spec_id": 239,
+          "value": "yellow"
+        },
+        {
+          "spec_id": 240,
+          "value": "single"
+        }
+      ],
+      "elements": []
+    },
+    {
+      "id": 16625,
+      "label_id": 1126,
+      "type": "polyline",
+      "frame": 12,
+      "group": 0,
+      "source": "manual",
+      "score": 1.0,
+      "occluded": false,
+      "outside": false,
+      "z_order": 0,
+      "rotation": 0.0,
+      "points": [
+        764.400390625,
+        555.53125,
+        646.8449091403527,
+        454.6778410533552,
+        617.2955689030059,
+        430.5887049903031,
+        577.1470087979178,
+        388.83420248101174
+      ],
+      "attributes": [
+        {
+          "spec_id": 237,
+          "value": "L1"
+        },
+        {
+          "spec_id": 238,
+          "value": "dashed"
+        },
+        {
+          "spec_id": 239,
+          "value": "white"
+        },
+        {
+          "spec_id": 240,
+          "value": "single"
+        }
+      ],
+      "elements": []
+    },
+    {
+      "id": 16626,
+      "label_id": 1126,
+      "type": "polyline",
+      "frame": 12,
+      "group": 0,
+      "source": "manual",
+      "score": 1.0,
+      "occluded": false,
+      "outside": false,
+      "z_order": 0,
+      "rotation": 0.0,
+      "points": [
+        1187.7265625,
+        551.677734375,
+        972.8512171936709,
+        493.2204587542401,
+        843.4122594148648,
+        449.8600138407455,
+        755.4066156645131,
+        416.13522335247035
+      ],
+      "attributes": [
+        {
+          "spec_id": 237,
+          "value": "L1"
+        },
+        {
+          "spec_id": 238,
+          "value": "dashed"
+        },
+        {
+          "spec_id": 239,
+          "value": "white"
+        },
+        {
+          "spec_id": 240,
+          "value": "single"
+        }
+      ],
+      "elements": []
+    },
+    {
+      "id": 16633,
+      "label_id": 1127,
+      "type": "polyline",
+      "frame": 13,
+      "group": 0,
+      "source": "manual",
+      "score": 1.0,
+      "occluded": false,
+      "outside": false,
+      "z_order": 0,
+      "rotation": 0.0,
+      "points": [
+        810.443359375,
+        395.7890625,
+        904.430081360475,
+        400.2508575565953,
+        1030.209940822555,
+        408.0598067028004,
+        1130.8896066004054,
+        415.0320827261967
+      ],
+      "attributes": [],
+      "elements": []
+    },
+    {
+      "id": 16632,
+      "label_id": 1127,
+      "type": "polyline",
+      "frame": 13,
+      "group": 0,
+      "source": "manual",
+      "score": 1.0,
+      "occluded": false,
+      "outside": false,
+      "z_order": 0,
+      "rotation": 0.0,
+      "points": [
+        801.240234375,
+        393.8359375,
+        746.8287541276113,
+        376.82401011798356,
+        724.5174708527411,
+        360.92722078463703
+      ],
+      "attributes": [],
+      "elements": []
+    },
+    {
+      "id": 16630,
+      "label_id": 1126,
+      "type": "polyline",
+      "frame": 13,
+      "group": 0,
+      "source": "manual",
+      "score": 1.0,
+      "occluded": false,
+      "outside": false,
+      "z_order": 0,
+      "rotation": 0.0,
+      "points": [
+        331.470703125,
+        608.947265625,
+        414.4010202479476,
+        522.7911022653971,
+        482.8103604911739,
+        448.57342181284184
+      ],
+      "attributes": [
+        {
+          "spec_id": 237,
+          "value": "L1"
+        },
+        {
+          "spec_id": 238,
+          "value": "solid"
+        },
+        {
+          "spec_id": 239,
+          "value": "yellow"
+        },
+        {
+          "spec_id": 240,
+          "value": "double"
+        }
+      ],
+      "elements": []
+    },
+    {
+      "id": 16631,
+      "label_id": 1127,
+      "type": "polyline",
+      "frame": 13,
+      "group": 0,
+      "source": "manual",
+      "score": 1.0,
+      "occluded": false,
+      "outside": false,
+      "z_order": 0,
+      "rotation": 0.0,
+      "points": [
+        1274.322265625,
+        556.95703125,
+        990.6148619446649,
+        455.25128829767345
+      ],
+      "attributes": [],
+      "elements": []
+    },
+    {
+      "id": 16634,
+      "label_id": 1126,
+      "type": "polyline",
+      "frame": 14,
+      "group": 0,
+      "source": "manual",
+      "score": 1.0,
+      "occluded": false,
+      "outside": false,
+      "z_order": 0,
+      "rotation": 0.0,
+      "points": [
+        132.8828125,
+        658.177734375,
+        327.2768889419858,
+        548.0216701274221,
+        493.5914501090956,
+        452.9847780319287,
+        567.0290485465193,
+        408.05824722315083
+      ],
+      "attributes": [
+        {
+          "spec_id": 237,
+          "value": "L1"
+        },
+        {
+          "spec_id": 238,
+          "value": "solid"
+        },
+        {
+          "spec_id": 239,
+          "value": "yellow"
+        },
+        {
+          "spec_id": 240,
+          "value": "single"
+        }
+      ],
+      "elements": []
+    },
+    {
+      "id": 16636,
+      "label_id": 1126,
+      "type": "polyline",
+      "frame": 14,
+      "group": 0,
+      "source": "manual",
+      "score": 1.0,
+      "occluded": false,
+      "outside": false,
+      "z_order": 0,
+      "rotation": 0.0,
+      "points": [
+        1278.908203125,
+        593.50390625,
+        938.031003988599,
+        498.538361007988,
+        807.5777118039732,
+        462.0514248797226,
+        718.6595482804332,
+        433.0618043942486,
+        667.1779808665779,
+        409.07039433730824,
+        666.3782671980116,
+        406.82119964446974
+      ],
+      "attributes": [
+        {
+          "spec_id": 237,
+          "value": "L1"
+        },
+        {
+          "spec_id": 238,
+          "value": "solid"
+        },
+        {
+          "spec_id": 239,
+          "value": "white"
+        },
+        {
+          "spec_id": 240,
+          "value": "single"
+        }
+      ],
+      "elements": []
+    },
+    {
+      "id": 16637,
+      "label_id": 1126,
+      "type": "polyline",
+      "frame": 14,
+      "group": 0,
+      "source": "manual",
+      "score": 1.0,
+      "occluded": false,
+      "outside": false,
+      "z_order": 0,
+      "rotation": 0.0,
+      "points": [
+        1278.74609375,
+        536.95703125,
+        1192.9122196385288,
+        520.500034738383,
+        1109.3366577376073,
+        504.04307081194565,
+        1053.1893690474135,
+        492.10370482610233,
+        765.9669456960291,
+        429.50270479220853
+      ],
+      "attributes": [
+        {
+          "spec_id": 237,
+          "value": "L1"
+        },
+        {
+          "spec_id": 238,
+          "value": "solid"
+        },
+        {
+          "spec_id": 239,
+          "value": "white"
+        },
+        {
+          "spec_id": 240,
+          "value": "single"
+        }
+      ],
+      "elements": []
+    },
+    {
+      "id": 16638,
+      "label_id": 1126,
+      "type": "polyline",
+      "frame": 14,
+      "group": 0,
+      "source": "manual",
+      "score": 1.0,
+      "occluded": false,
+      "outside": false,
+      "z_order": 0,
+      "rotation": 0.0,
+      "points": [
+        1.38671875,
+        533.6796875,
+        76.55228815914961,
+        524.1760499289157,
+        185.41272819580627,
+        503.0087421440112,
+        263.17018536484466,
+        488.32122245652863
+      ],
+      "attributes": [
+        {
+          "spec_id": 237,
+          "value": "L1"
+        },
+        {
+          "spec_id": 238,
+          "value": "solid"
+        },
+        {
+          "spec_id": 239,
+          "value": "white"
+        },
+        {
+          "spec_id": 240,
+          "value": "single"
+        }
+      ],
+      "elements": []
+    },
+    {
+      "id": 16635,
+      "label_id": 1126,
+      "type": "polyline",
+      "frame": 14,
+      "group": 0,
+      "source": "manual",
+      "score": 1.0,
+      "occluded": false,
+      "outside": false,
+      "z_order": 0,
+      "rotation": 0.0,
+      "points": [
+        900.08984375,
+        668.544921875,
+        733.3436097136328,
+        534.6301080594203,
+        667.6817569931081,
+        474.5840716899984,
+        635.7148023791706,
+        440.4571877102535,
+        620.5520982312082,
+        417.216347734171,
+        616.9666154839688,
+        400.4120972681958,
+        617.614594293711,
+        391.98837274155085
+      ],
+      "attributes": [
+        {
+          "spec_id": 237,
+          "value": "L1"
+        },
+        {
+          "spec_id": 238,
+          "value": "dashed"
+        },
+        {
+          "spec_id": 239,
+          "value": "white"
+        },
+        {
+          "spec_id": 240,
+          "value": "single"
+        }
+      ],
+      "elements": []
+    },
+    {
+      "id": 16639,
+      "label_id": 1126,
+      "type": "polyline",
+      "frame": 15,
+      "group": 0,
+      "source": "manual",
+      "score": 1.0,
+      "occluded": false,
+      "outside": false,
+      "z_order": 0,
+      "rotation": 0.0,
+      "points": [
+        372.68359375,
+        529.302734375,
+        455.5229354559742,
+        406.98099898484725,
+        471.006806738631,
+        378.33583711193205
+      ],
+      "attributes": [
+        {
+          "spec_id": 237,
+          "value": "L1"
+        },
+        {
+          "spec_id": 238,
+          "value": "dashed"
+        },
+        {
+          "spec_id": 239,
+          "value": "white"
+        },
+        {
+          "spec_id": 240,
+          "value": "single"
+        }
+      ],
+      "elements": []
+    },
+    {
+      "id": 16640,
+      "label_id": 1126,
+      "type": "polyline",
+      "frame": 15,
+      "group": 0,
+      "source": "manual",
+      "score": 1.0,
+      "occluded": false,
+      "outside": false,
+      "z_order": 0,
+      "rotation": 0.0,
+      "points": [
+        974.232421875,
+        540.142578125,
+        743.5229413133784,
+        410.07777324137714,
+        714.1035858763316,
+        380.6584178043304
+      ],
+      "attributes": [
+        {
+          "spec_id": 237,
+          "value": "L1"
+        },
+        {
+          "spec_id": 238,
+          "value": "dashed"
+        },
+        {
+          "spec_id": 239,
+          "value": "white"
+        },
+        {
+          "spec_id": 240,
+          "value": "single"
+        }
+      ],
+      "elements": []
+    }
+  ],
+  "tracks": [],
+  "intervals": []
+}

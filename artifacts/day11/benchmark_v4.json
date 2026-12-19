@@ -1,0 +1,41 @@
+{
+  "evaluated_frames": 17,
+  "baseline_hsv": {
+    "mean_iou": 0.2913,
+    "mean_boundary_f1": 0.1047,
+    "avg_sec_per_frame": 0.041
+  },
+  "v4_segformer_shapely": {
+    "mean_iou": 0.4769,
+    "mean_boundary_f1": 0.2568,
+    "invalid_polygons": 0,
+    "avg_sec_per_frame": 2.646
+  },
+  "per_camera": {
+    "fisheye_front": {
+      "baseline_iou": 0.5736,
+      "v4_iou": 0.7096,
+      "v4_bf1": 0.4145
+    },
+    "fisheye_left": {
+      "baseline_iou": 0.1191,
+      "v4_iou": 0.2316,
+      "v4_bf1": 0.0731
+    },
+    "fisheye_rear": {
+      "baseline_iou": 0.3293,
+      "v4_iou": 0.388,
+      "v4_bf1": 0.1562
+    },
+    "fisheye_right": {
+      "baseline_iou": 0.0966,
+      "v4_iou": 0.2122,
+      "v4_bf1": 0.1111
+    },
+    "front": {
+      "baseline_iou": 0.3919,
+      "v4_iou": 0.7004,
+      "v4_bf1": 0.4185
+    }
+  }
+}

@@ -1,0 +1,100 @@
+{
+  "chapters": null,
+  "chunks_updated_date": "2026-11-20T09:36:59.882326Z",
+  "chunk_size": 60,
+  "size": 12,
+  "image_quality": 70,
+  "start_frame": 0,
+  "stop_frame": 11,
+  "frame_filter": "",
+  "frames": [
+    {
+      "width": 1280,
+      "height": 966,
+      "name": "B01_02688_FV.png",
+      "related_files": 0,
+      "has_related_context": false
+    },
+    {
+      "width": 1280,
+      "height": 966,
+      "name": "B02_03177_FV.png",
+      "related_files": 0,
+      "has_related_context": false
+    },
+    {
+      "width": 1280,
+      "height": 966,
+      "name": "B03_04267_RV.png",
+      "related_files": 0,
+      "has_related_context": false
+    },
+    {
+      "width": 1280,
+      "height": 966,
+      "name": "B04_05535_RV.png",
+      "related_files": 0,
+      "has_related_context": false
+    },
+    {
+      "width": 1280,
+      "height": 966,
+      "name": "B05_05780_MVL.png",
+      "related_files": 0,
+      "has_related_context": false
+    },
+    {
+      "width": 1280,
+      "height": 966,
+      "name": "B06_04068_MVL.png",
+      "related_files": 0,
+      "has_related_context": false
+    },
+    {
+      "width": 1280,
+      "height": 966,
+      "name": "B07_01216_MVR.png",
+      "related_files": 0,
+      "has_related_context": false
+    },
+    {
+      "width": 1280,
+      "height": 966,
+      "name": "B08_05783_MVR.png",
+      "related_files": 0,
+      "has_related_context": false
+    },
+    {
+      "width": 1280,
+      "height": 966,
+      "name": "B09_02686_FV.png",
+      "related_files": 0,
+      "has_related_context": false
+    },
+    {
+      "width": 1280,
+      "height": 966,
+      "name": "B10_01153_MVL.png",
+      "related_files": 0,
+      "has_related_context": false
+    },
+    {
+      "width": 1280,
+      "height": 966,
+      "name": "B11_07282_RV.png",
+      "related_files": 0,
+      "has_related_context": false
+    },
+    {
+      "width": 1280,
+      "height": 966,
+      "name": "B12_05885_MVR.png",
+      "related_files": 0,
+      "has_related_context": false
+    }
+  ],
+  "deleted_frames": [],
+  "included_frames": null,
+  "storage": "local",
+  "cloud_storage_id": null
+}

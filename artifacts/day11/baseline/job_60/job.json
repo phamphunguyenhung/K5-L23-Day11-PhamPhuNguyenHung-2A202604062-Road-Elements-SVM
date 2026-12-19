@@ -1,0 +1,40 @@
+{
+  "url": "http://localhost:8080/api/jobs/60",
+  "id": 60,
+  "task_id": 61,
+  "task_name": "fisheye",
+  "project_id": 5,
+  "project_name": "d11-road-phamphunguyenhung",
+  "assignee": null,
+  "guide_id": null,
+  "dimension": "2d",
+  "mode": "annotation",
+  "media_type": "image",
+  "bug_tracker": "",
+  "status": "annotation",
+  "stage": "annotation",
+  "state": "in progress",
+  "frame_count": 12,
+  "start_frame": 0,
+  "stop_frame": 11,
+  "data_chunk_size": 60,
+  "data_compressed_chunk_type": "imageset",
+  "data_original_chunk_type": "imageset",
+  "created_date": "2026-11-20T09:36:59.887544Z",
+  "updated_date": "2026-11-20T10:55:02.906836Z",
+  "issues": {
+    "url": "http://localhost:8080/api/issues?job_id=60",
+    "count": 0
+  },
+  "labels": {
+    "url": "http://localhost:8080/api/labels?job_id=60"
+  },
+  "type": "annotation",
+  "organization": null,
+  "target_storage": null,
+  "source_storage": null,
+  "assignee_updated_date": null,
+  "parent_job_id": null,
+  "replicas_count": 0,
+  "consensus_replicas": 0
+}

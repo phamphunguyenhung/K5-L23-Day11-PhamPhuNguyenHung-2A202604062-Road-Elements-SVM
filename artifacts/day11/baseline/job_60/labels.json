@@ -1,0 +1,320 @@
+{
+  "count": 10,
+  "next": null,
+  "previous": null,
+  "results": [
+    {
+      "id": 1126,
+      "name": "lane",
+      "color": "#ffd400",
+      "attributes": [
+        {
+          "id": 237,
+          "name": "position",
+          "mutable": false,
+          "input_type": "select",
+          "default_value": "L1",
+          "values": [
+            "L1",
+            "R1",
+            "L2",
+            "R2",
+            "other"
+          ]
+        },
+        {
+          "id": 238,
+          "name": "style",
+          "mutable": false,
+          "input_type": "select",
+          "default_value": "solid",
+          "values": [
+            "solid",
+            "dashed"
+          ]
+        },
+        {
+          "id": 239,
+          "name": "color",
+          "mutable": false,
+          "input_type": "select",
+          "default_value": "white",
+          "values": [
+            "white",
+            "yellow",
+            "other"
+          ]
+        },
+        {
+          "id": 240,
+          "name": "kind",
+          "mutable": false,
+          "input_type": "select",
+          "default_value": "single",
+          "values": [
+            "single",
+            "double"
+          ]
+        }
+      ],
+      "type": "polyline",
+      "sublabels": [],
+      "project_id": 5,
+      "parent_id": null,
+      "has_parent": false
+    },
+    {
+      "id": 1127,
+      "name": "road_curb",
+      "color": "#ff7f0e",
+      "attributes": [],
+      "type": "polyline",
+      "sublabels": [],
+      "project_id": 5,
+      "parent_id": null,
+      "has_parent": false
+    },
+    {
+      "id": 1128,
+      "name": "crosswalk",
+      "color": "#e377c2",
+      "attributes": [],
+      "type": "polygon",
+      "sublabels": [],
+      "project_id": 5,
+      "parent_id": null,
+      "has_parent": false
+    },
+    {
+      "id": 1129,
+      "name": "drivable",
+      "color": "#2ca02c",
+      "attributes": [
+        {
+          "id": 241,
+          "name": "area_type",
+          "mutable": false,
+          "input_type": "select",
+          "default_value": "direct",
+          "values": [
+            "direct",
+            "alternative"
+          ]
+        }
+      ],
+      "type": "polygon",
+      "sublabels": [],
+      "project_id": 5,
+      "parent_id": null,
+      "has_parent": false
+    },
+    {
+      "id": 1130,
+      "name": "traffic_light",
+      "color": "#d62728",
+      "attributes": [
+        {
+          "id": 242,
+          "name": "color",
+          "mutable": false,
+          "input_type": "select",
+          "default_value": "red",
+          "values": [
+            "red",
+            "yellow",
+            "green",
+            "off",
+            "unknown"
+          ]
+        },
+        {
+          "id": 243,
+          "name": "type",
+          "mutable": false,
+          "input_type": "select",
+          "default_value": "vehicle",
+          "values": [
+            "vehicle",
+            "pedestrian",
+            "beacon"
+          ]
+        },
+        {
+          "id": 244,
+          "name": "facing",
+          "mutable": false,
+          "input_type": "select",
+          "default_value": "front",
+          "values": [
+            "front",
+            "side",
+            "back"
+          ]
+        },
+        {
+          "id": 245,
+          "name": "edge_zone",
+          "mutable": false,
+          "input_type": "checkbox",
+          "default_value": "false",
+          "values": [
+            "false"
+          ]
+        }
+      ],
+      "type": "rectangle",
+      "sublabels": [],
+      "project_id": 5,
+      "parent_id": null,
+      "has_parent": false
+    },
+    {
+      "id": 1131,
+      "name": "traffic_sign",
+      "color": "#1f77b4",
+      "attributes": [
+        {
+          "id": 246,
+          "name": "group",
+          "mutable": false,
+          "input_type": "select",
+          "default_value": "prohibitory",
+          "values": [
+            "prohibitory",
+            "mandatory",
+            "warning",
+            "information",
+            "supplementary",
+            "other"
+          ]
+        },
+        {
+          "id": 247,
+          "name": "facing",
+          "mutable": false,
+          "input_type": "select",
+          "default_value": "front",
+          "values": [
+            "front",
+            "side",
+            "back"
+          ]
+        },
+        {
+          "id": 248,
+          "name": "edge_zone",
+          "mutable": false,
+          "input_type": "checkbox",
+          "default_value": "false",
+          "values": [
+            "false"
+          ]
+        }
+      ],
+      "type": "rectangle",
+      "sublabels": [],
+      "project_id": 5,
+      "parent_id": null,
+      "has_parent": false
+    },
+    {
+      "id": 1132,
+      "name": "camera",
+      "color": "#7f7f7f",
+      "attributes": [
+        {
+          "id": 249,
+          "name": "value",
+          "mutable": false,
+          "input_type": "select",
+          "default_value": "front",
+          "values": [
+            "front",
+            "fisheye_front",
+            "fisheye_rear",
+            "fisheye_left",
+            "fisheye_right"
+          ]
+        }
+      ],
+      "type": "tag",
+      "sublabels": [],
+      "project_id": 5,
+      "parent_id": null,
+      "has_parent": false
+    },
+    {
+      "id": 1133,
+      "name": "timeofday",
+      "color": "#bcbd22",
+      "attributes": [
+        {
+          "id": 250,
+          "name": "value",
+          "mutable": false,
+          "input_type": "select",
+          "default_value": "day",
+          "values": [
+            "day",
+            "dusk",
+            "night"
+          ]
+        }
+      ],
+      "type": "tag",
+      "sublabels": [],
+      "project_id": 5,
+      "parent_id": null,
+      "has_parent": false
+    },
+    {
+      "id": 1134,
+      "name": "weather",
+      "color": "#17becf",
+      "attributes": [
+        {
+          "id": 251,
+          "name": "value",
+          "mutable": false,
+          "input_type": "select",
+          "default_value": "clear",
+          "values": [
+            "clear",
+            "overcast",
+            "rain",
+            "fog",
+            "other"
+          ]
+        }
+      ],
+      "type": "tag",
+      "sublabels": [],
+      "project_id": 5,
+      "parent_id": null,
+      "has_parent": false
+    },
+    {
+      "id": 1135,
+      "name": "source",
+      "color": "#8c564b",
+      "attributes": [
+        {
+          "id": 252,
+          "name": "value",
+          "mutable": false,
+          "input_type": "select",
+          "default_value": "real",
+          "values": [
+            "real",
+            "simulated"
+          ]
+        }
+      ],
+      "type": "tag",
+      "sublabels": [],
+      "project_id": 5,
+      "parent_id": null,
+      "has_parent": false
+    }
+  ]
+}

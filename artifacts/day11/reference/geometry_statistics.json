@@ -1,0 +1,154 @@
+{
+  "fisheye_front:crosswalk": {
+    "count": 5,
+    "median_pts": 105,
+    "min_pts": 9,
+    "max_pts": 152,
+    "y_min_p10": 374.2,
+    "y_max_p90": 724.6
+  },
+  "fisheye_front:drivable": {
+    "count": 3,
+    "median_pts": 27,
+    "min_pts": 11,
+    "max_pts": 29,
+    "y_min_p10": 348.4,
+    "y_max_p90": 721.8
+  },
+  "fisheye_front:lane": {
+    "count": 1,
+    "median_pts": 4,
+    "min_pts": 4,
+    "max_pts": 4,
+    "y_min_p10": 382.9,
+    "y_max_p90": 418.2
+  },
+  "fisheye_front:road_curb": {
+    "count": 7,
+    "median_pts": 3,
+    "min_pts": 2,
+    "max_pts": 5,
+    "y_min_p10": 342.4,
+    "y_max_p90": 681.9
+  },
+  "fisheye_left:crosswalk": {
+    "count": 5,
+    "median_pts": 16,
+    "min_pts": 8,
+    "max_pts": 25,
+    "y_min_p10": 58.3,
+    "y_max_p90": 667.5
+  },
+  "fisheye_left:drivable": {
+    "count": 8,
+    "median_pts": 30,
+    "min_pts": 14,
+    "max_pts": 38,
+    "y_min_p10": 32.9,
+    "y_max_p90": 914.0
+  },
+  "fisheye_left:lane": {
+    "count": 2,
+    "median_pts": 4,
+    "min_pts": 3,
+    "max_pts": 4,
+    "y_min_p10": 252.4,
+    "y_max_p90": 779.4
+  },
+  "fisheye_left:road_curb": {
+    "count": 5,
+    "median_pts": 7,
+    "min_pts": 4,
+    "max_pts": 10,
+    "y_min_p10": 53.7,
+    "y_max_p90": 725.4
+  },
+  "fisheye_rear:crosswalk": {
+    "count": 2,
+    "median_pts": 12,
+    "min_pts": 6,
+    "max_pts": 12,
+    "y_min_p10": 308.0,
+    "y_max_p90": 708.3
+  },
+  "fisheye_rear:drivable": {
+    "count": 8,
+    "median_pts": 18,
+    "min_pts": 7,
+    "max_pts": 19,
+    "y_min_p10": 257.1,
+    "y_max_p90": 717.2
+  },
+  "fisheye_rear:lane": {
+    "count": 2,
+    "median_pts": 5,
+    "min_pts": 5,
+    "max_pts": 5,
+    "y_min_p10": 283.5,
+    "y_max_p90": 425.4
+  },
+  "fisheye_rear:road_curb": {
+    "count": 6,
+    "median_pts": 6,
+    "min_pts": 4,
+    "max_pts": 9,
+    "y_min_p10": 237.6,
+    "y_max_p90": 611.8
+  },
+  "fisheye_right:crosswalk": {
+    "count": 6,
+    "median_pts": 19,
+    "min_pts": 12,
+    "max_pts": 74,
+    "y_min_p10": 24.9,
+    "y_max_p90": 725.9
+  },
+  "fisheye_right:drivable": {
+    "count": 7,
+    "median_pts": 23,
+    "min_pts": 7,
+    "max_pts": 34,
+    "y_min_p10": 7.9,
+    "y_max_p90": 959.5
+  },
+  "fisheye_right:lane": {
+    "count": 3,
+    "median_pts": 3,
+    "min_pts": 3,
+    "max_pts": 3,
+    "y_min_p10": 171.5,
+    "y_max_p90": 745.8
+  },
+  "fisheye_right:road_curb": {
+    "count": 4,
+    "median_pts": 7,
+    "min_pts": 4,
+    "max_pts": 8,
+    "y_min_p10": 33.3,
+    "y_max_p90": 541.6
+  },
+  "front:drivable": {
+    "count": 20,
+    "median_pts": 14,
+    "min_pts": 8,
+    "max_pts": 39,
+    "y_min_p10": 243.5,
+    "y_max_p90": 720.0
+  },
+  "front:lane": {
+    "count": 42,
+    "median_pts": 4,
+    "min_pts": 2,
+    "max_pts": 8,
+    "y_min_p10": 294.3,
+    "y_max_p90": 672.9
+  },
+  "front:road_curb": {
+    "count": 4,
+    "median_pts": 4,
+    "min_pts": 2,
+    "max_pts": 4,
+    "y_min_p10": 360.9,
+    "y_max_p90": 626.0
+  }
+}

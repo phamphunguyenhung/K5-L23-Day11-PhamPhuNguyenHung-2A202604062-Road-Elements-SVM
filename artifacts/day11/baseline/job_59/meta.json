@@ -1,0 +1,128 @@
+{
+  "chapters": null,
+  "chunks_updated_date": "2026-11-20T09:36:43.978437Z",
+  "chunk_size": 72,
+  "size": 16,
+  "image_quality": 70,
+  "start_frame": 0,
+  "stop_frame": 15,
+  "frame_filter": "",
+  "frames": [
+    {
+      "width": 1280,
+      "height": 720,
+      "name": "A01_bc5fadac-fa6dd225.jpg",
+      "related_files": 0,
+      "has_related_context": false
+    },
+    {
+      "width": 1280,
+      "height": 720,
+      "name": "A02_b3c26aff-63a0d7d6.jpg",
+      "related_files": 0,
+      "has_related_context": false
+    },
+    {
+      "width": 1280,
+      "height": 720,
+      "name": "A03_b1c66a42-6f7d68ca.jpg",
+      "related_files": 0,
+      "has_related_context": false
+    },
+    {
+      "width": 1280,
+      "height": 720,
+      "name": "A04_b7a8e795-0ff55db2.jpg",
+      "related_files": 0,
+      "has_related_context": false
+    },
+    {
+      "width": 1280,
+      "height": 720,
+      "name": "A05_b2576c8c-2de20b8a.jpg",
+      "related_files": 0,
+      "has_related_context": false
+    },
+    {
+      "width": 1280,
+      "height": 720,
+      "name": "A06_b8c66e31-37045eec.jpg",
+      "related_files": 0,
+      "has_related_context": false
+    },
+    {
+      "width": 1280,
+      "height": 720,
+      "name": "A07_b41ace08-c8468690.jpg",
+      "related_files": 0,
+      "has_related_context": false
+    },
+    {
+      "width": 1280,
+      "height": 720,
+      "name": "A08_c0deebc1-16cfa791.jpg",
+      "related_files": 0,
+      "has_related_context": false
+    },
+    {
+      "width": 1280,
+      "height": 720,
+      "name": "A09_c7e6d5d1-c8af9fe3.jpg",
+      "related_files": 0,
+      "has_related_context": false
+    },
+    {
+      "width": 1280,
+      "height": 720,
+      "name": "A10_b6ff1331-f6d3fba8.jpg",
+      "related_files": 0,
+      "has_related_context": false
+    },
+    {
+      "width": 1280,
+      "height": 720,
+      "name": "A11_c1f35f18-b529c043.jpg",
+      "related_files": 0,
+      "has_related_context": false
+    },
+    {
+      "width": 1280,
+      "height": 720,
+      "name": "A12_c0f978fa-9b4e623f.jpg",
+      "related_files": 0,
+      "has_related_context": false
+    },
+    {
+      "width": 1280,
+      "height": 720,
+      "name": "A13_c179d309-b446fda3.jpg",
+      "related_files": 0,
+      "has_related_context": false
+    },
+    {
+      "width": 1280,
+      "height": 720,
+      "name": "A14_ca04d99f-c1282bb7.jpg",
+      "related_files": 0,
+      "has_related_context": false
+    },
+    {
+      "width": 1280,
+      "height": 720,
+      "name": "A15_be85bd88-d849c034.jpg",
+      "related_files": 0,
+      "has_related_context": false
+    },
+    {
+      "width": 1280,
+      "height": 720,
+      "name": "A16_b6f77fda-33d2260f.jpg",
+      "related_files": 0,
+      "has_related_context": false
+    }
+  ],
+  "deleted_frames": [],
+  "included_frames": null,
+  "storage": "local",
+  "cloud_storage_id": null
+}

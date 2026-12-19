@@ -1,0 +1,133 @@
+{
+  "lane": {
+    "type": "polyline",
+    "attributes": {
+      "position": [
+        "L1",
+        "R1",
+        "L2",
+        "R2",
+        "other"
+      ],
+      "style": [
+        "solid",
+        "dashed"
+      ],
+      "color": [
+        "white",
+        "yellow",
+        "other"
+      ],
+      "kind": [
+        "single",
+        "double"
+      ]
+    }
+  },
+  "road_curb": {
+    "type": "polyline",
+    "attributes": {}
+  },
+  "crosswalk": {
+    "type": "polygon",
+    "attributes": {}
+  },
+  "drivable": {
+    "type": "polygon",
+    "attributes": {
+      "area_type": [
+        "direct",
+        "alternative"
+      ]
+    }
+  },
+  "traffic_light": {
+    "type": "rectangle",
+    "attributes": {
+      "color": [
+        "red",
+        "yellow",
+        "green",
+        "off",
+        "unknown"
+      ],
+      "type": [
+        "vehicle",
+        "pedestrian",
+        "beacon"
+      ],
+      "facing": [
+        "front",
+        "side",
+        "back"
+      ],
+      "edge_zone": [
+        "false"
+      ]
+    }
+  },
+  "traffic_sign": {
+    "type": "rectangle",
+    "attributes": {
+      "group": [
+        "prohibitory",
+        "mandatory",
+        "warning",
+        "information",
+        "supplementary",
+        "other"
+      ],
+      "facing": [
+        "front",
+        "side",
+        "back"
+      ],
+      "edge_zone": [
+        "false"
+      ]
+    }
+  },
+  "camera": {
+    "type": "tag",
+    "attributes": {
+      "value": [
+        "front",
+        "fisheye_front",
+        "fisheye_rear",
+        "fisheye_left",
+        "fisheye_right"
+      ]
+    }
+  },
+  "timeofday": {
+    "type": "tag",
+    "attributes": {
+      "value": [
+        "day",
+        "dusk",
+        "night"
+      ]
+    }
+  },
+  "weather": {
+    "type": "tag",
+    "attributes": {
+      "value": [
+        "clear",
+        "overcast",
+        "rain",
+        "fog",
+        "other"
+      ]
+    }
+  },
+  "source": {
+    "type": "tag",
+    "attributes": {
+      "value": [
+        "real",
+        "simulated"
+      ]
+    }
+  }
+}
